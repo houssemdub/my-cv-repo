@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Mohamed Houssem Eddine SAIGHI</h1>
-<p align="center"><strong>Full-Stack Developer &amp; IT Infrastructure Engineer</strong></p>
+<p align="center"><strong>Full-Stack Developer</strong></p>
 
 <p align="center">
   <a href="https://houssemdub.github.io/my-cv-repo/"><strong>🌐 Live Interactive CV</strong></a>

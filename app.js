@@ -14,9 +14,9 @@ const CV_DATA = {
       "actions.copyEmail": "Copy Email",
       "actions.viewWork": "Explore Case Studies",
       "actions.print": "Print CV",
-      "hero.badge": "Open to Full-Stack & Infrastructure Roles",
+      "hero.badge": "Open to Full-Stack Developer Roles",
       "hero.headline": "I build enterprise software & resilient infrastructure that scale.",
-      "hero.sub": "Full-Stack Developer & IT Infrastructure Engineer with 6+ years in banking IT. Bridging backend engineering (.NET 8, Node.js, Python, PHP) with production DevOps (Docker, Linux, Nginx, Windows Server).",
+      "hero.sub": "Full-Stack Developer with 6+ years in banking IT. Bridging backend engineering (.NET 8, Node.js, Python, PHP) with production DevOps (Docker, Linux, Nginx, Windows Server).",
       "hero.location": "Algiers, Algeria (Remote / Relocation Ready)",
       "spec.tabTldr": "Recruiter TL;DR",
       "spec.tabStack": "Core Stack",
@@ -49,7 +49,7 @@ const CV_DATA = {
     specTabs: {
       tldr: [
         { k: "Experience", v: "6+ years in mission-critical Banking IT", hi: true },
-        { k: "Primary Role", v: "Full-Stack Developer & IT Infra Engineer" },
+        { k: "Primary Role", v: "Full-Stack Developer" },
         { k: "Scale Served", v: "500+ internal staff · 10,000+ monthly visitors" },
         { k: "Top Wins", v: "-40% manual work · -60% deploy time · 99.5% uptime", hi: true },
         { k: "Languages", v: "Arabic (Native) · French & English (Pro)" },
@@ -249,9 +249,9 @@ const CV_DATA = {
       "actions.copyEmail": "Copier l'email",
       "actions.viewWork": "Voir les Projets",
       "actions.print": "Imprimer CV",
-      "hero.badge": "Ouvert aux postes Full-Stack & Infrastructure",
+      "hero.badge": "Ouvert aux postes de Développeur Full-Stack",
       "hero.headline": "Je conçois des logiciels d'entreprise et des infrastructures résilientes.",
-      "hero.sub": "Développeur Full-Stack & Ingénieur Infrastructure IT avec 6+ ans dans le secteur bancaire. J'allie génie logiciel (.NET 8, Node.js, Python, PHP) et DevOps de production (Docker, Linux, Nginx, Windows Server).",
+      "hero.sub": "Développeur Full-Stack avec 6+ ans dans le secteur bancaire. J'allie génie logiciel (.NET 8, Node.js, Python, PHP) et DevOps de production (Docker, Linux, Nginx, Windows Server).",
       "hero.location": "Alger, Algérie (Télétravail / Mobilité)",
       "spec.tabTldr": "Résumé Recruteur",
       "spec.tabStack": "Stack Principal",
@@ -284,7 +284,7 @@ const CV_DATA = {
     specTabs: {
       tldr: [
         { k: "Expérience", v: "6+ ans en IT Bancaire critique", hi: true },
-        { k: "Poste Actuel", v: "Ingénieur Infra IT & Développeur Full-Stack" },
+        { k: "Poste Cible", v: "Développeur Full-Stack" },
         { k: "Échelle", v: "500+ collaborateurs · 10 000+ visiteurs/mois" },
         { k: "Impact Clé", v: "-40 % manuel · -60 % déploiement · 99,5 % SLA", hi: true },
         { k: "Langues", v: "Arabe (Natif) · Français & Anglais (Pro)" },

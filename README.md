@@ -1,6 +1,8 @@
 # Mohamed Houssem Eddine SAIGHI — Interactive CV
 
-A responsive, bilingual (**English / French**) web CV built with vanilla HTML, CSS, and JavaScript, ready for **GitHub Pages**.
+A responsive, bilingual (**English / French**) web CV built with vanilla HTML, CSS, and JavaScript, deployed on **GitHub Pages**.
+
+🌐 **Live Site**: https://houssemdub.github.io/my-cv-repo/
 
 ## Features
 

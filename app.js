@@ -1,94 +1,209 @@
+const EMAIL = "houssem1996saighi@gmail.com";
+
 const CV_DATA = {
   en: {
     pdf: "CV_Mohamed_Houssem_Eddine_SAIGHI_2026DEC_EN.pdf",
     ui: {
-      "nav.summary": "Summary",
-      "nav.skills": "Skills",
+      "nav.impact": "Impact",
       "nav.experience": "Experience",
-      "nav.projects": "Projects",
-      "nav.certifications": "Certifications",
-      "nav.education": "Education",
-      "actions.downloadPdf": "Download PDF",
-      "actions.print": "Print / Save as PDF",
-      "hero.role": "Full-Stack Developer & IT Infrastructure Engineer",
-      "hero.location": "Algiers, Algeria",
-      "stats.years": "Years in Banking IT",
-      "stats.manual": "Manual Work Reduced",
-      "stats.deploy": "Faster Deployments",
-      "stats.uptime": "Uptime Maintained",
-      "sections.summary": "Professional Summary",
-      "sections.skills": "Core Skills",
-      "sections.experience": "Professional Experience",
-      "sections.projects": "Projects",
+      "nav.projects": "Case Studies",
+      "nav.skills": "Tech Stack",
+      "nav.credentials": "Credentials",
+      "nav.contact": "Hire Me",
+      "actions.downloadPdf": "Download CV",
+      "actions.copyEmail": "Copy Email",
+      "actions.viewWork": "Explore Case Studies",
+      "actions.print": "Print CV",
+      "hero.badge": "Open to Full-Stack & Infrastructure Roles",
+      "hero.headline": "I build enterprise software & resilient infrastructure that scale.",
+      "hero.sub": "Full-Stack Developer & IT Infrastructure Engineer with 6+ years in banking IT. Bridging backend engineering (.NET 8, Node.js, Python, PHP) with production DevOps (Docker, Linux, Nginx, Windows Server).",
+      "hero.location": "Algiers, Algeria (Remote / Relocation Ready)",
+      "spec.tabTldr": "Recruiter TL;DR",
+      "spec.tabStack": "Core Stack",
+      "kickers.impact": "01 / PROVEN RESULTS",
+      "sections.impact": "Production Impact at Scale",
+      "kickers.experience": "02 / CAREER TRACK",
+      "sections.experience": "Experience & Ownership",
+      "kickers.projects": "03 / SELECTED ENGINEERING",
+      "sections.projects": "Featured Systems & Case Studies",
+      "projects.intro": "End-to-end systems architected, built, and shipped—from OCR document pipelines to P2P streaming engines and enterprise WordPress suites.",
+      "kickers.skills": "04 / CAPABILITIES",
+      "sections.skills": "Technical Arsenal",
+      "kickers.credentials": "05 / CREDENTIALS",
+      "sections.credentials": "Certifications, Education & Languages",
       "sections.certifications": "Certifications & Training",
       "sections.education": "Education",
       "sections.languages": "Languages",
-      "summary.body":
-        "Full-Stack Developer with over 6 years of experience in the banking sector, specializing in the design of enterprise software, intranet portals, and the management of critical web infrastructure (C#/.NET 8, VB.NET, Node.js, PHP, WordPress, Python, Docker, Rocky Linux, Windows Server). Delivered solutions that reduced manual processing by 40%, accelerated deployments by 60%, and maintained 99.5% availability for more than 500 users and 10,000 monthly visitors."
+      "kickers.contact": "06 / NEXT STEP",
+      "cta.title": "Looking for a Full-Stack Engineer who owns the entire lifecycle?",
+      "cta.body": "From database design and API architecture to Dockerized CI/CD and production Linux/Windows servers—let's discuss how I can add immediate value to your team.",
+      "cta.emailBtn": "Email houssem1996saighi@gmail.com",
+      "footer.note": "Built with zero frameworks, deployed on GitHub Pages",
+      "toast.copied": "Email copied to clipboard: houssem1996saighi@gmail.com",
+      "modal.problem": "Challenge",
+      "modal.architecture": "Architecture & Engineering",
+      "modal.impact": "Delivered Outcomes",
+      "modal.stack": "Technologies Used",
+      "case.inspect": "Architecture Deep-Dive →"
     },
-    skills: [
+    specTabs: {
+      tldr: [
+        { k: "Experience", v: "6+ years in mission-critical Banking IT", hi: true },
+        { k: "Primary Role", v: "Full-Stack Developer & IT Infra Engineer" },
+        { k: "Scale Served", v: "500+ internal staff · 10,000+ monthly visitors" },
+        { k: "Top Wins", v: "-40% manual work · -60% deploy time · 99.5% uptime", hi: true },
+        { k: "Languages", v: "Arabic (Native) · French & English (Pro)" },
+        { k: "Work Style", v: "Agile sprints, code reviews, sole infra owner" }
+      ],
+      stack: [
+        { k: "Backend", v: "C# (.NET 8), VB.NET, Node.js (Express v5), Python (FastAPI), PHP, Java (Spring Boot)", hi: true },
+        { k: "Frontend", v: "JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, RTL UI" },
+        { k: "CMS & Data", v: "WordPress (Custom Plugins/Themes), WooCommerce, SQLite, MySQL" },
+        { k: "DevOps", v: "Docker, Docker Compose, Portainer, CI/CD, IaC, Nginx, Apache", hi: true },
+        { k: "Systems", v: "Rocky Linux, Ubuntu, Windows Server 2016/2019, Active Directory, LDAP" }
+      ]
+    },
+    impacts: [
       {
-        title: "Languages & Frameworks",
-        items: [
-          "C#", "VB.NET", ".NET 8 / .NET Framework", "Node.js (Express v5)",
-          "PHP", "JavaScript (ES6+)", "Python", "PowerShell", "Bash",
-          "HTML5", "CSS3", "Tailwind CSS", "Java", "Spring Boot"
-        ]
+        metric: "4h → 15m",
+        label: "Environment Provisioning",
+        detail: "Containerized apps with Docker, Compose & Portainer, cutting deployment time by 60%."
       },
       {
-        title: "Web Development & CMS",
-        items: [
-          "WordPress", "WooCommerce", "Custom Themes & Plugins",
-          "Responsive Design", "RESTful APIs", "OCR (Tesseract.js, PaddleOCR)"
-        ]
+        metric: "-40%",
+        label: "Manual Operations",
+        detail: "Built 12+ automation tools in C# (.NET 8) and VB.NET for 200+ banking employees."
       },
       {
-        title: "DevOps & Infrastructure",
-        items: [
-          "Docker", "Docker Compose", "Portainer", "CI/CD Pipelines",
-          "Infrastructure as Code (IaC)", "Monitoring", "Windows Server 2016/2019",
-          "Active Directory", "LDAP", "Rocky Linux", "Ubuntu",
-          "Nginx", "Apache", "aaPanel", "WHM/cPanel", "ISPConfig"
-        ]
-      }
-    ],
-    experience: [
+        metric: "40+ Apps",
+        label: "Unified Intranet Portal",
+        detail: "Centralized tools for 500+ staff with instant search, favorites & FR/AR/EN support."
+      },
       {
-        role: "IT Infrastructure Engineer & Full-Stack Developer",
-        company: "Al Salam Bank Algeria — Dely Ibrahim, Algiers, Algeria",
-        period: "March 2020 – Present",
-        bullets: [
-          "Solely responsible for the administration, maintenance, upgrades, and security of the bank's official website (10,000+ visitors/month), including custom theme and plugin development, maintaining 99.5% availability.",
-          "Designed and deployed the Unified Applications Portal, centralizing more than 40 business tools for 500+ employees, with instant search, favorites, categories, and trilingual support (French/Arabic/English).",
-          "Developed more than 12 automation tools using VB.NET and C# (.NET 8), reducing manual processing by 40% for over 200 employees.",
-          "Containerized applications using Docker, Docker Compose, and Portainer, reducing deployment time by 60% and environment setup time from 4 hours to 15 minutes.",
-          "Automated SSL/TLS certificate management for Nginx and Apache, securing more than 15 web applications.",
-          "Collaborated with cross-functional teams using Agile methodologies, including sprints, code reviews, and technical documentation."
-        ]
+        metric: "99.5%",
+        label: "Production Availability",
+        detail: "Solely managing official bank web platform (10k+ visitors/mo) & 15+ SSL-automated apps."
       }
     ],
+    experience: {
+      role: "IT Infrastructure Engineer & Full-Stack Developer",
+      company: "Al Salam Bank Algeria — Dely Ibrahim, Algiers, Algeria",
+      period: "March 2020 – Present",
+      pillars: [
+        {
+          tag: "Portal Engineering",
+          text: "Designed and deployed the Unified Applications Portal centralizing 40+ business tools for 500+ employees with instant search, favorites, categories, and trilingual support (FR/AR/EN)."
+        },
+        {
+          tag: "Enterprise Automation",
+          text: "Engineered 12+ internal automation tools in C# (.NET 8) and VB.NET, reducing manual processing by 40% across 200+ employees."
+        },
+        {
+          tag: "Docker & CI/CD",
+          text: "Containerized applications via Docker, Docker Compose, and Portainer—slashing deployment time by 60% and reducing environment setup from 4 hours to 15 minutes."
+        },
+        {
+          tag: "Web & SSL Security",
+          text: "Sole owner of the bank's official website (10,000+ monthly visitors, 99.5% uptime) including custom WordPress themes/plugins and automated SSL/TLS across 15+ Nginx & Apache apps."
+        }
+      ]
+    },
     projects: [
       {
-        title: "Enterprise EDMS — Enterprise Document Management System",
-        descriptions: [
-          "Designed and developed a custom, self-hosted enterprise document management solution featuring a trilingual interface (French, Arabic, English), full-text search, role-based access control (RBAC), and an audit log.",
-          "Integrated a hybrid optical character recognition (OCR) pipeline combining Tesseract.js and PaddleOCR for the automatic indexing of scanned documents."
+        id: "edms",
+        type: "ENTERPRISE PLATFORM",
+        title: "Enterprise EDMS — Document Management System",
+        summary: "Self-hosted, trilingual (FR/AR/EN) document management platform with hybrid OCR indexing, RBAC, and immutable audit trails.",
+        flow: ["Scanned Docs", "Tesseract + PaddleOCR", "SQLite FTS", "RBAC & Audit"],
+        tech: ["Node.js", "Express v5", "SQLite", "Tailwind CSS", "Tesseract.js", "PaddleOCR"],
+        problem: "Organizations needed a self-hosted, multi-language document archive capable of indexing scanned paper files with strict access governance.",
+        architecture: [
+          "Built a lightweight Express v5 backend backed by SQLite full-text search for zero-dependency deployment.",
+          "Engineered a dual-engine OCR pipeline combining Tesseract.js and PaddleOCR to maximize recognition accuracy across French, Arabic, and English scans.",
+          "Implemented granular Role-Based Access Control (RBAC) and an action audit log for compliance."
         ],
-        tech: ["Node.js", "Express v5", "SQLite", "HTML5", "CSS3", "Tailwind CSS", "Tesseract.js", "PaddleOCR"]
+        outcome: "Delivered an air-gapped-ready enterprise GED/EDMS supporting instant full-text retrieval across scanned and digital documents."
       },
       {
-        title: "EvoScrapper — Full-Stack Indexing & P2P Streaming Platform",
-        descriptions: [
-          "Developed a web application combining an asynchronous API backend with a real-time P2P streaming engine, featuring a custom video player and subtitle synchronization."
+        id: "evoscrapper",
+        type: "ASYNC & STREAMING",
+        title: "EvoScrapper — Indexing & P2P Streaming Platform",
+        summary: "High-concurrency media indexing backend paired with a real-time P2P streaming engine, custom video player, and subtitle sync.",
+        flow: ["FastAPI Async", "Node.js Bridge", "P2P Engine", "Video + Sub Sync"],
+        tech: ["Python", "FastAPI", "Node.js", "JavaScript (ES6+)", "RESTful APIs", "HTML5/CSS3"],
+        problem: "Standard media scrapers suffered from blocking I/O and poor playback synchronization when streaming peer-to-peer sources in browser.",
+        architecture: [
+          "Designed an asynchronous Python/FastAPI indexing service communicating over clean RESTful APIs.",
+          "Paired with a Node.js real-time P2P streaming engine feeding a custom HTML5 video player.",
+          "Built client-side subtitle parsing and offset synchronization controls in vanilla ES6+."
         ],
-        tech: ["Python", "FastAPI", "Node.js", "JavaScript (ES6+)", "HTML5", "CSS3", "RESTful APIs"]
+        outcome: "Achieved responsive non-blocking indexing and smooth browser playback with synchronized multi-track subtitles."
       },
       {
-        title: "Custom WordPress Plugin Suite (CVTech Manager & License Manager Pro)",
-        descriptions: [
-          "Built complete business-focused plugins, including a bilingual recruitment management system (Arabic/French, with RTL support and CSV export) and a secure software license manager."
+        id: "wpsuite",
+        type: "PRODUCTION PLUGINS",
+        title: "WordPress Suite: CVTech Manager & License Pro",
+        summary: "Bilingual RTL-ready recruitment ATS plugin with CSV exports alongside a secure software licensing & activation manager.",
+        flow: ["WP Hooks / API", "AR/FR RTL UI", "MySQL Schema", "CSV & License Auth"],
+        tech: ["PHP", "WordPress", "MySQL", "JavaScript", "Tailwind CSS", "HTML5/CSS3"],
+        problem: "Off-the-shelf WordPress plugins lacked native Arabic/French RTL parity for HR workflows and secure on-premise license verification.",
+        architecture: [
+          "Developed CVTech Manager with custom MySQL tables, bilingual AR/FR templates, full RTL layout mirroring, and one-click CSV candidate export.",
+          "Built License Manager Pro with structured key generation, domain/seat validation endpoints, and admin lifecycle controls."
         ],
-        tech: ["PHP", "WordPress", "MySQL", "JavaScript", "Tailwind CSS", "HTML5", "CSS3"]
+        outcome: "Streamlined bilingual candidate intake and protected commercial software distributions inside a unified WordPress admin."
+      }
+    ],
+    skillFilters: [
+      { id: "all", label: "All Capabilities" },
+      { id: "backend", label: "Backend & Systems" },
+      { id: "web", label: "Web, CMS & AI/OCR" },
+      { id: "devops", label: "DevOps & Infrastructure" }
+    ],
+    skills: [
+      {
+        category: "backend",
+        title: "Languages & Backend Frameworks",
+        items: [
+          { name: "C# / .NET 8", core: true },
+          { name: "Node.js (Express v5)", core: true },
+          { name: "Python (FastAPI)", core: true },
+          { name: "PHP", core: true },
+          { name: "VB.NET", core: false },
+          { name: ".NET Framework", core: false },
+          { name: "Java / Spring Boot", core: false },
+          { name: "PowerShell", core: false },
+          { name: "Bash", core: false }
+        ]
+      },
+      {
+        category: "web",
+        title: "Web, CMS & Data Pipelines",
+        items: [
+          { name: "JavaScript (ES6+)", core: true },
+          { name: "WordPress Custom Dev", core: true },
+          { name: "RESTful APIs", core: true },
+          { name: "Tailwind CSS", core: false },
+          { name: "HTML5 / CSS3", core: false },
+          { name: "WooCommerce", core: false },
+          { name: "Tesseract.js / PaddleOCR", core: true },
+          { name: "SQLite / MySQL", core: false }
+        ]
+      },
+      {
+        category: "devops",
+        title: "DevOps, Cloud & Server Ops",
+        items: [
+          { name: "Docker & Compose", core: true },
+          { name: "Portainer", core: true },
+          { name: "Nginx & Apache", core: true },
+          { name: "CI/CD Pipelines", core: true },
+          { name: "Rocky Linux / Ubuntu", core: true },
+          { name: "Windows Server 2016/2019", core: false },
+          { name: "Active Directory / LDAP", core: false },
+          { name: "IaC & Monitoring", core: false },
+          { name: "aaPanel / WHM / ISPConfig", core: false }
+        ]
       }
     ],
     certifications: [
@@ -105,14 +220,14 @@ const CV_DATA = {
     ],
     education: [
       {
-        degree: "Higher Technician Certificate (BTS) in IT, Database Specialization",
+        degree: "Higher Technician Certificate (BTS) — IT & Databases",
         school: "ETM Ibn Rochd, Algiers, Algeria",
-        meta: "Honors: Very Good | Aug 2016 – Aug 2019"
+        meta: "Honors: Very Good · Aug 2016 – Aug 2019"
       },
       {
-        degree: "Attestation of College Studies (AEC) in Database Systems Management",
+        degree: "AEC — Database Systems Management",
         school: "Cégep de Saint-Félicien, Quebec, Canada (Distance Learning)",
-        meta: "GPA: 40.33/50 | Aug 2016 – Aug 2019"
+        meta: "GPA: 40.33/50 · Aug 2016 – Aug 2019"
       }
     ],
     languages: [
@@ -124,93 +239,206 @@ const CV_DATA = {
   fr: {
     pdf: "CV_Mohamed_Houssem_Eddine_SAIGHI_2026DEC_FR.pdf",
     ui: {
-      "nav.summary": "Profil",
-      "nav.skills": "Compétences",
+      "nav.impact": "Impact",
       "nav.experience": "Expérience",
       "nav.projects": "Projets",
-      "nav.certifications": "Certifications",
-      "nav.education": "Études",
-      "actions.downloadPdf": "Télécharger PDF",
-      "actions.print": "Imprimer / Enregistrer PDF",
-      "hero.role": "Développeur Full-Stack & Ingénieur Infrastructure IT",
-      "hero.location": "Alger, Algérie",
-      "stats.years": "Ans en IT Bancaire",
-      "stats.manual": "Traitement manuel réduit",
-      "stats.deploy": "Déploiements accélérés",
-      "stats.uptime": "Disponibilité garantie",
-      "sections.summary": "Résumé Professionnel",
-      "sections.skills": "Compétences Principales",
-      "sections.experience": "Expérience Professionnelle",
-      "sections.projects": "Projets",
+      "nav.skills": "Stack",
+      "nav.credentials": "Diplômes",
+      "nav.contact": "Contact",
+      "actions.downloadPdf": "Télécharger CV",
+      "actions.copyEmail": "Copier l'email",
+      "actions.viewWork": "Voir les Projets",
+      "actions.print": "Imprimer CV",
+      "hero.badge": "Ouvert aux postes Full-Stack & Infrastructure",
+      "hero.headline": "Je conçois des logiciels d'entreprise et des infrastructures résilientes.",
+      "hero.sub": "Développeur Full-Stack & Ingénieur Infrastructure IT avec 6+ ans dans le secteur bancaire. J'allie génie logiciel (.NET 8, Node.js, Python, PHP) et DevOps de production (Docker, Linux, Nginx, Windows Server).",
+      "hero.location": "Alger, Algérie (Télétravail / Mobilité)",
+      "spec.tabTldr": "Résumé Recruteur",
+      "spec.tabStack": "Stack Principal",
+      "kickers.impact": "01 / RÉSULTATS PROUVÉS",
+      "sections.impact": "Impact Mesurable en Production",
+      "kickers.experience": "02 / PARCOURS",
+      "sections.experience": "Expérience & Responsabilités",
+      "kickers.projects": "03 / RÉALISATIONS CLÉS",
+      "sections.projects": "Systèmes Conçus & Études de Cas",
+      "projects.intro": "Systèmes complets architecturés et mis en production — du pipeline OCR documentaire au streaming P2P temps réel et suites WordPress.",
+      "kickers.skills": "04 / COMPÉTENCES",
+      "sections.skills": "Arsenal Technique",
+      "kickers.credentials": "05 / PARCOURS ACADÉMIQUE",
+      "sections.credentials": "Certifications, Études & Langues",
       "sections.certifications": "Certifications & Formations",
       "sections.education": "Études",
       "sections.languages": "Langues",
-      "summary.body":
-        "Développeur Full-Stack avec plus de 6 ans d'expérience dans le secteur bancaire, spécialisé dans la conception de logiciels d'entreprise, de portails intranet et la gestion d'infrastructures web critiques (C#/.NET 8, VB.NET, Node.js, PHP, WordPress, Python, Docker, Rocky Linux, Windows Server). Réalisation de solutions réduisant le traitement manuel de 40 %, accélérant les déploiements de 60 % et garantissant 99,5 % de disponibilité pour plus de 500 utilisateurs et 10 000 visiteurs mensuels."
+      "kickers.contact": "06 / PROCHAINE ÉTAPE",
+      "cta.title": "Vous cherchez un ingénieur Full-Stack autonome de bout en bout ?",
+      "cta.body": "De la modélisation SQL et conception d'APIs jusqu'à la conteneurisation Docker et l'exploitation Linux/Windows — échangeons sur vos besoins.",
+      "cta.emailBtn": "Écrire à houssem1996saighi@gmail.com",
+      "footer.note": "Conçu sans framework lourd, déployé sur GitHub Pages",
+      "toast.copied": "Email copié : houssem1996saighi@gmail.com",
+      "modal.problem": "Enjeu",
+      "modal.architecture": "Architecture & Choix Techniques",
+      "modal.impact": "Résultats Livrés",
+      "modal.stack": "Technologies Utilisées",
+      "case.inspect": "Détails techniques →"
     },
-    skills: [
+    specTabs: {
+      tldr: [
+        { k: "Expérience", v: "6+ ans en IT Bancaire critique", hi: true },
+        { k: "Poste Actuel", v: "Ingénieur Infra IT & Développeur Full-Stack" },
+        { k: "Échelle", v: "500+ collaborateurs · 10 000+ visiteurs/mois" },
+        { k: "Impact Clé", v: "-40 % manuel · -60 % déploiement · 99,5 % SLA", hi: true },
+        { k: "Langues", v: "Arabe (Natif) · Français & Anglais (Pro)" },
+        { k: "Méthode", v: "Sprints Agile, revues de code, docs techniques" }
+      ],
+      stack: [
+        { k: "Backend", v: "C# (.NET 8), VB.NET, Node.js (Express v5), Python (FastAPI), PHP, Java (Spring Boot)", hi: true },
+        { k: "Frontend", v: "JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Interfaces RTL" },
+        { k: "CMS & Data", v: "WordPress (Plugins/Thèmes sur mesure), WooCommerce, SQLite, MySQL" },
+        { k: "DevOps", v: "Docker, Docker Compose, Portainer, CI/CD, IaC, Nginx, Apache", hi: true },
+        { k: "Systèmes", v: "Rocky Linux, Ubuntu, Windows Server 2016/2019, Active Directory, LDAP" }
+      ]
+    },
+    impacts: [
       {
-        title: "Langages et Frameworks",
-        items: [
-          "C#", "VB.NET", ".NET 8 / .NET Framework", "Node.js (Express v5)",
-          "PHP", "JavaScript (ES6+)", "Python", "PowerShell", "Bash",
-          "HTML5", "CSS3", "Tailwind CSS", "Java", "Spring Boot"
-        ]
+        metric: "4h → 15m",
+        label: "Provisionnement d'Environnement",
+        detail: "Conteneurisation via Docker, Compose et Portainer : déploiements accélérés de 60 %."
       },
       {
-        title: "Développement Web et CMS",
-        items: [
-          "WordPress", "WooCommerce", "Thèmes & Plugins sur mesure",
-          "Intégration Responsive", "APIs RESTful", "OCR (Tesseract.js, PaddleOCR)"
-        ]
+        metric: "-40 %",
+        label: "Traitement Manuel",
+        detail: "12+ outils d'automatisation en C# (.NET 8) et VB.NET pour plus de 200 employés."
       },
       {
-        title: "DevOps et Infrastructure",
-        items: [
-          "Docker", "Docker Compose", "Portainer", "Pipelines CI/CD",
-          "Infrastructure as Code (IaC)", "Monitoring", "Windows Server 2016/2019",
-          "Active Directory", "LDAP", "Rocky Linux", "Ubuntu",
-          "Nginx", "Apache", "aaPanel", "WHM/cPanel", "ISPConfig"
-        ]
-      }
-    ],
-    experience: [
+        metric: "40+ Outils",
+        label: "Portail Intranet Unifié",
+        detail: "Centralisation pour 500+ collaborateurs avec recherche instantanée, favoris et support FR/AR/EN."
+      },
       {
-        role: "Ingénieur Infrastructure IT & Développeur Full-Stack",
-        company: "Al Salam Bank Algeria — Dely Ibrahim, Alger, Algérie",
-        period: "Mars 2020 – Présent",
-        bullets: [
-          "Responsable unique de l'administration, de la maintenance, des montées de version et de la sécurité du site officiel de la banque (10 000+ visiteurs/mois), avec développement de thèmes/plugins sur mesure et 99,5 % de disponibilité.",
-          "Conception et déploiement du Portail Unifié des Applications centralisant plus de 40 outils métiers pour 500+ collaborateurs (recherche instantanée, favoris, catégories, support trilingue FR/AR/EN).",
-          "Développement de plus de 12 outils d'automatisation en VB.NET et C# (.NET 8), réduisant le traitement manuel de 40 % pour plus de 200 employés.",
-          "Conteneurisation d'applications via Docker, Docker Compose et Portainer, réduisant le temps de déploiement de 60 % et la configuration des environnements de 4 h à 15 min.",
-          "Automatisation des certificats SSL/TLS sous Nginx et Apache, sécurisant plus de 15 applications web.",
-          "Collaboration en méthodologie Agile (sprints, revues de code, documentation technique) avec des équipes pluridisciplinaires."
-        ]
+        metric: "99,5 %",
+        label: "Disponibilité en Production",
+        detail: "Administration du site officiel (10k+ visiteurs/mois) et automatisation SSL sur 15+ apps."
       }
     ],
+    experience: {
+      role: "Ingénieur Infrastructure IT & Développeur Full-Stack",
+      company: "Al Salam Bank Algeria — Dely Ibrahim, Alger, Algérie",
+      period: "Mars 2020 – Présent",
+      pillars: [
+        {
+          tag: "Ingénierie Portail",
+          text: "Conception et déploiement du Portail Unifié des Applications centralisant plus de 40 outils métiers pour 500+ collaborateurs (recherche instantanée, favoris, catégories, support trilingue FR/AR/EN)."
+        },
+        {
+          tag: "Automatisation Métier",
+          text: "Développement de plus de 12 outils d'automatisation en VB.NET et C# (.NET 8), réduisant le traitement manuel de 40 % pour plus de 200 employés."
+        },
+        {
+          tag: "Docker & CI/CD",
+          text: "Conteneurisation des applications via Docker, Docker Compose et Portainer, réduisant le temps de déploiement de 60 % et la configuration de 4 h à 15 min."
+        },
+        {
+          tag: "Web & Sécurité SSL",
+          text: "Responsable unique du site officiel de la banque (10 000+ visiteurs/mois, 99,5 % de disponibilité), thèmes/plugins sur mesure et automatisation SSL/TLS sur 15+ applications Nginx/Apache."
+        }
+      ]
+    },
     projects: [
       {
-        title: "Enterprise EDMS — Gestion Électronique des Documents d'Entreprise",
-        descriptions: [
-          "Conception et développement d'une solution GED auto-hébergée sur mesure pour les besoins d'entreprise, dotée d'une interface trilingue (Français, Arabe, Anglais), d'une recherche plein texte, d'un contrôle d'accès basé sur les rôles (RBAC) et d'un journal d'audit.",
-          "Intégration d'un pipeline hybride de reconnaissance optique de caractères (OCR) combinant Tesseract.js et PaddleOCR pour l'indexation automatique des documents numérisés."
+        id: "edms",
+        type: "PLATEFORME ENTREPRISE",
+        title: "Enterprise EDMS — Gestion Électronique des Documents",
+        summary: "Solution GED auto-hébergée et trilingue (FR/AR/EN) avec indexation OCR hybride, contrôle d'accès RBAC et journal d'audit.",
+        flow: ["Docs Numérisés", "Tesseract + PaddleOCR", "SQLite FTS", "RBAC & Audit"],
+        tech: ["Node.js", "Express v5", "SQLite", "Tailwind CSS", "Tesseract.js", "PaddleOCR"],
+        problem: "Besoin d'une GED souveraine, auto-hébergée et multilingue capable d'indexer automatiquement des documents scannés avec traçabilité stricte.",
+        architecture: [
+          "Backend léger sous Node.js / Express v5 couplé à SQLite et recherche plein texte.",
+          "Pipeline OCR hybride combinant Tesseract.js et PaddleOCR pour maximiser la précision sur les documents français, arabes et anglais.",
+          "Gestion granulaire des rôles (RBAC) et journalisation complète des accès."
         ],
-        tech: ["Node.js", "Express v5", "SQLite", "HTML5", "CSS3", "Tailwind CSS", "Tesseract.js", "PaddleOCR"]
+        outcome: "Solution GED prête pour déploiement interne offrant une recherche plein texte instantanée sur archives scannées et numériques."
       },
       {
-        title: "EvoScrapper — Plateforme Full-Stack d'Indexation & Streaming P2P",
-        descriptions: [
-          "Développement d'une application web combinant un backend API asynchrone et un moteur de streaming P2P en temps réel avec lecteur vidéo personnalisé et synchronisation de sous-titres."
+        id: "evoscrapper",
+        type: "ASYNCHRONE & STREAMING",
+        title: "EvoScrapper — Indexation & Streaming P2P",
+        summary: "Backend API asynchrone couplé à un moteur de streaming P2P temps réel avec lecteur vidéo personnalisé et synchronisation de sous-titres.",
+        flow: ["FastAPI Async", "Passerelle Node.js", "Moteur P2P", "Lecteur + Sous-titres"],
+        tech: ["Python", "FastAPI", "Node.js", "JavaScript (ES6+)", "APIs RESTful", "HTML5/CSS3"],
+        problem: "Les indexeurs classiques souffraient d'entrées/sorties bloquantes et d'une mauvaise synchronisation lors du streaming P2P dans le navigateur.",
+        architecture: [
+          "Service d'indexation asynchrone en Python / FastAPI exposant des APIs RESTful.",
+          "Moteur de streaming P2P temps réel en Node.js alimentant un lecteur HTML5 sur mesure.",
+          "Synchronisation dynamique des sous-titres côté client en JavaScript ES6+."
         ],
-        tech: ["Python", "FastAPI", "Node.js", "JavaScript (ES6+)", "HTML5", "CSS3", "APIs RESTful"]
+        outcome: "Indexation non-bloquante fluide et lecture navigateur réactive avec pistes de sous-titres synchronisées."
       },
       {
-        title: "Suite de Plugins WordPress Sur Mesure (CVTech Manager & License Manager Pro)",
-        descriptions: [
-          "Création de plugins métiers complets incluant un système de gestion de candidatures bilingue (Arabe/Français avec support RTL et export CSV) et un gestionnaire de licences logicielles sécurisé."
+        id: "wpsuite",
+        type: "PLUGINS PRODUCTION",
+        title: "Suite WordPress : CVTech Manager & License Pro",
+        summary: "Plugin de recrutement bilingue AR/FR avec support RTL et export CSV, accompagné d'un gestionnaire sécurisé de licences logicielles.",
+        flow: ["Hooks WP / API", "Interface RTL AR/FR", "Schéma MySQL", "Export CSV & Licences"],
+        tech: ["PHP", "WordPress", "MySQL", "JavaScript", "Tailwind CSS", "HTML5/CSS3"],
+        problem: "Manque de plugins WordPress gérant nativement le bilinguisme Arabe/Français en RTL pour le recrutement et la validation sécurisée de licences.",
+        architecture: [
+          "CVTech Manager avec tables MySQL dédiées, interface bilingue AR/FR en mode RTL complet et export CSV en un clic.",
+          "License Manager Pro avec génération de clés, endpoints de validation et gestion du cycle de vie."
         ],
-        tech: ["PHP", "WordPress", "MySQL", "JavaScript", "Tailwind CSS", "HTML5", "CSS3"]
+        outcome: "Processus de candidature bilingue fluidifié et distribution logicielle sécurisée depuis un back-office unifié."
+      }
+    ],
+    skillFilters: [
+      { id: "all", label: "Tout voir" },
+      { id: "backend", label: "Backend & Systèmes" },
+      { id: "web", label: "Web, CMS & OCR" },
+      { id: "devops", label: "DevOps & Infrastructure" }
+    ],
+    skills: [
+      {
+        category: "backend",
+        title: "Langages & Frameworks Backend",
+        items: [
+          { name: "C# / .NET 8", core: true },
+          { name: "Node.js (Express v5)", core: true },
+          { name: "Python (FastAPI)", core: true },
+          { name: "PHP", core: true },
+          { name: "VB.NET", core: false },
+          { name: ".NET Framework", core: false },
+          { name: "Java / Spring Boot", core: false },
+          { name: "PowerShell", core: false },
+          { name: "Bash", core: false }
+        ]
+      },
+      {
+        category: "web",
+        title: "Web, CMS & Pipelines OCR",
+        items: [
+          { name: "JavaScript (ES6+)", core: true },
+          { name: "WordPress Sur Mesure", core: true },
+          { name: "APIs RESTful", core: true },
+          { name: "Tailwind CSS", core: false },
+          { name: "HTML5 / CSS3", core: false },
+          { name: "WooCommerce", core: false },
+          { name: "Tesseract.js / PaddleOCR", core: true },
+          { name: "SQLite / MySQL", core: false }
+        ]
+      },
+      {
+        category: "devops",
+        title: "DevOps, Serveurs & Sécurité",
+        items: [
+          { name: "Docker & Compose", core: true },
+          { name: "Portainer", core: true },
+          { name: "Nginx & Apache", core: true },
+          { name: "Pipelines CI/CD", core: true },
+          { name: "Rocky Linux / Ubuntu", core: true },
+          { name: "Windows Server 2016/2019", core: false },
+          { name: "Active Directory / LDAP", core: false },
+          { name: "IaC & Monitoring", core: false },
+          { name: "aaPanel / WHM / ISPConfig", core: false }
+        ]
       }
     ],
     certifications: [
@@ -227,14 +455,14 @@ const CV_DATA = {
     ],
     education: [
       {
-        degree: "BTS Informatique, Option Base de Données",
+        degree: "BTS Informatique — Option Base de Données",
         school: "ETM Ibn Rochd, Alger, Algérie",
-        meta: "Mention : Très bien | Août 2016 – Août 2019"
+        meta: "Mention : Très bien · Août 2016 – Août 2019"
       },
       {
-        degree: "Attestation d'Études Collégiales (AEC), Gestion de Systèmes de Bases de Données",
-        school: "Cégep de Saint-Félicien, Québec, Canada (Formation à distance)",
-        meta: "GPA : 40.33/50 | Août 2016 – Août 2019"
+        degree: "AEC — Gestion de Systèmes de Bases de Données",
+        school: "Cégep de Saint-Félicien, Québec, Canada (À distance)",
+        meta: "GPA : 40.33/50 · Août 2016 – Août 2019"
       }
     ],
     languages: [
@@ -245,7 +473,120 @@ const CV_DATA = {
   }
 };
 
+let currentLang = localStorage.getItem("cv-lang") || "en";
+let currentSpecTab = "tldr";
+let currentSkillFilter = "all";
+
+function renderSpecPanel(data) {
+  const rows = data.specTabs[currentSpecTab] || data.specTabs.tldr;
+  document.getElementById("spec-body").innerHTML = rows
+    .map(
+      (r) => `
+      <div class="spec-row">
+        <span class="spec-key">${r.k}</span>
+        <span class="spec-val ${r.hi ? "spec-val-highlight" : ""}">${r.v}</span>
+      </div>`
+    )
+    .join("");
+}
+
+function renderSkills(data) {
+  document.getElementById("skill-filters").innerHTML = data.skillFilters
+    .map(
+      (f) => `
+      <button type="button" class="filter-pill ${f.id === currentSkillFilter ? "active" : ""}" data-skill-filter="${f.id}">
+        ${f.label}
+      </button>`
+    )
+    .join("");
+
+  const groups =
+    currentSkillFilter === "all"
+      ? data.skills
+      : data.skills.filter((g) => g.category === currentSkillFilter);
+
+  document.getElementById("skills-grid").innerHTML = groups
+    .map(
+      (g) => `
+      <div class="skill-group">
+        <h3>${g.title}</h3>
+        <div class="skill-items">
+          ${g.items
+            .map(
+              (item) =>
+                `<span class="skill-chip ${item.core ? "core" : ""}">${item.name}</span>`
+            )
+            .join("")}
+        </div>
+      </div>`
+    )
+    .join("");
+
+  document.querySelectorAll("[data-skill-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      currentSkillFilter = btn.dataset.skillFilter;
+      renderSkills(CV_DATA[currentLang]);
+    });
+  });
+}
+
+function openProjectModal(projectId) {
+  const data = CV_DATA[currentLang];
+  const proj = data.projects.find((p) => p.id === projectId);
+  if (!proj) return;
+
+  const modal = document.getElementById("project-modal");
+  document.getElementById("modal-content").innerHTML = `
+    <span class="case-type">${proj.type}</span>
+    <h2 id="modal-title" style="margin:0 0 0.75rem; font-size:1.35rem;">${proj.title}</h2>
+    <div class="arch-flow">
+      ${proj.flow
+        .map((step, i) => (i > 0 ? `<span class="arch-arrow">→</span><span>${step}</span>` : `<span>${step}</span>`))
+        .join("")}
+    </div>
+    <div class="modal-section">
+      <h4>${data.ui["modal.problem"]}</h4>
+      <p>${proj.problem}</p>
+    </div>
+    <div class="modal-section">
+      <h4>${data.ui["modal.architecture"]}</h4>
+      <ul>${proj.architecture.map((item) => `<li>${item}</li>`).join("")}</ul>
+    </div>
+    <div class="modal-section">
+      <h4>${data.ui["modal.impact"]}</h4>
+      <p>${proj.outcome}</p>
+    </div>
+    <div class="modal-section">
+      <h4>${data.ui["modal.stack"]}</h4>
+      <div class="tag-list" style="margin-top:0.5rem;">
+        ${proj.tech.map((t) => `<span class="tag">${t}</span>`).join("")}
+      </div>
+    </div>
+  `;
+  modal.hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function closeModal() {
+  const modal = document.getElementById("project-modal");
+  if (!modal.hidden) {
+    modal.hidden = true;
+    document.body.style.overflow = "";
+  }
+}
+
+function showToast(msg) {
+  const toast = document.getElementById("toast");
+  toast.textContent = msg;
+  toast.hidden = false;
+  clearTimeout(showToast._timer);
+  showToast._timer = setTimeout(() => {
+    toast.hidden = true;
+  }, 2800);
+}
+
 function renderCV(lang) {
+  currentLang = lang;
   const data = CV_DATA[lang] || CV_DATA.en;
   document.documentElement.lang = lang;
 
@@ -254,60 +595,86 @@ function renderCV(lang) {
     if (data.ui[key]) el.textContent = data.ui[key];
   });
 
-  const pdfLink = document.getElementById("download-pdf");
-  if (pdfLink) pdfLink.setAttribute("href", data.pdf);
+  ["download-pdf", "cta-pdf-link"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) el.setAttribute("href", data.pdf);
+  });
 
-  document.getElementById("skills-grid").innerHTML = data.skills
-    .map(
-      (group) => `
-      <div class="skill-card">
-        <h3>${group.title}</h3>
-        <div class="tag-list">
-          ${group.items.map((item) => `<span class="tag">${item}</span>`).join("")}
-        </div>
-      </div>`
-    )
-    .join("");
+  renderSpecPanel(data);
 
-  document.getElementById("experience-list").innerHTML = data.experience
+  document.getElementById("impact-grid").innerHTML = data.impacts
     .map(
-      (exp) => `
-      <article class="exp-card">
-        <div class="exp-header">
-          <div>
-            <h3 class="exp-role">${exp.role}</h3>
-            <div class="exp-company">${exp.company}</div>
-          </div>
-          <span class="exp-period">${exp.period}</span>
-        </div>
-        <ul class="exp-bullets">
-          ${exp.bullets.map((b) => `<li>${b}</li>`).join("")}
-        </ul>
+      (item) => `
+      <article class="impact-card">
+        <div class="impact-metric">${item.metric}</div>
+        <div class="impact-label">${item.label}</div>
+        <p class="impact-detail">${item.detail}</p>
       </article>`
     )
     .join("");
+
+  const exp = data.experience;
+  document.getElementById("experience-list").innerHTML = `
+    <article class="exp-card">
+      <div class="exp-top">
+        <div>
+          <h3 class="exp-role">${exp.role}</h3>
+          <div class="exp-company">${exp.company}</div>
+        </div>
+        <span class="exp-period">${exp.period}</span>
+      </div>
+      <div class="exp-pillars">
+        ${exp.pillars
+          .map(
+            (p) => `
+          <div class="pillar-item">
+            <span class="pillar-tag">${p.tag}</span>
+            <p>${p.text}</p>
+          </div>`
+          )
+          .join("")}
+      </div>
+    </article>`;
 
   document.getElementById("projects-grid").innerHTML = data.projects
     .map(
       (proj) => `
-      <article class="project-card">
+      <article class="case-card">
         <div>
+          <span class="case-type">${proj.type}</span>
           <h3>${proj.title}</h3>
-          ${proj.descriptions.map((d) => `<p>${d}</p>`).join("")}
+          <p class="case-summary">${proj.summary}</p>
+          <div class="arch-flow">
+            ${proj.flow
+              .map((step, i) => (i > 0 ? `<span class="arch-arrow">→</span><span>${step}</span>` : `<span>${step}</span>`))
+              .join("")}
+          </div>
+          <div class="tag-list">
+            ${proj.tech.map((t) => `<span class="tag">${t}</span>`).join("")}
+          </div>
         </div>
-        <div class="tag-list">
-          ${proj.tech.map((t) => `<span class="tag">${t}</span>`).join("")}
+        <div class="case-footer no-print">
+          <button type="button" class="case-link-btn" data-open-project="${proj.id}">
+            ${data.ui["case.inspect"]}
+          </button>
         </div>
       </article>`
     )
     .join("");
 
+  document.querySelectorAll("[data-open-project]").forEach((btn) => {
+    btn.addEventListener("click", () => openProjectModal(btn.dataset.openProject));
+  });
+
+  renderSkills(data);
+
+  document.getElementById("cert-count").textContent = String(data.certifications.length);
   document.getElementById("certifications-list").innerHTML = data.certifications
     .map(
       (c) => `
       <li class="cert-item">
-        <span><strong>${c.name}</strong> — ${c.issuer}</span>
-        <span class="cert-meta">${c.date}</span>
+        <span><strong>${c.name}</strong> <span class="cert-issuer">— ${c.issuer}</span></span>
+        <span class="cert-date">${c.date}</span>
       </li>`
     )
     .join("");
@@ -315,10 +682,10 @@ function renderCV(lang) {
   document.getElementById("education-list").innerHTML = data.education
     .map(
       (edu) => `
-      <div class="edu-card">
-        <h3>${edu.degree}</h3>
-        <p class="edu-meta">${edu.school}</p>
-        <p class="edu-meta">${edu.meta}</p>
+      <div class="edu-item">
+        <h4>${edu.degree}</h4>
+        <p>${edu.school}</p>
+        <p>${edu.meta}</p>
       </div>`
     )
     .join("");
@@ -328,7 +695,7 @@ function renderCV(lang) {
       (l) => `
       <li class="lang-item">
         <strong>${l.name}</strong>
-        <span class="cert-meta">${l.level}</span>
+        <span class="lang-level">${l.level}</span>
       </li>`
     )
     .join("");
@@ -339,10 +706,8 @@ function renderCV(lang) {
 }
 
 function initTheme() {
-  const saved = localStorage.getItem("cv-theme");
-  const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-  const theme = saved || (prefersDark ? "dark" : "light");
-  document.documentElement.setAttribute("data-theme", theme);
+  const saved = localStorage.getItem("cv-theme") || "dark";
+  document.documentElement.setAttribute("data-theme", saved);
 
   document.getElementById("theme-toggle").addEventListener("click", () => {
     const current = document.documentElement.getAttribute("data-theme");
@@ -354,8 +719,7 @@ function initTheme() {
 
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();
-  const savedLang = localStorage.getItem("cv-lang") || "en";
-  renderCV(savedLang);
+  renderCV(currentLang);
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -363,5 +727,34 @@ document.addEventListener("DOMContentLoaded", () => {
       localStorage.setItem("cv-lang", lang);
       renderCV(lang);
     });
+  });
+
+  document.querySelectorAll("[data-spec-tab]").forEach((tab) => {
+    tab.addEventListener("click", () => {
+      currentSpecTab = tab.dataset.specTab;
+      document.querySelectorAll("[data-spec-tab]").forEach((t) => {
+        const active = t === tab;
+        t.classList.toggle("active", active);
+        t.setAttribute("aria-selected", String(active));
+      });
+      renderSpecPanel(CV_DATA[currentLang]);
+    });
+  });
+
+  document.getElementById("copy-email-btn").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(EMAIL);
+      showToast(CV_DATA[currentLang].ui["toast.copied"]);
+    } catch {
+      window.location.href = `mailto:${EMAIL}`;
+    }
+  });
+
+  document.querySelectorAll("[data-close-modal]").forEach((el) => {
+    el.addEventListener("click", closeModal);
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeModal();
   });
 });

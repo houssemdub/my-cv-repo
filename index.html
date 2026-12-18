@@ -1,36 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mohamed Houssem Eddine SAIGHI — Full-Stack Developer</title>
-  <meta name="description" content="Full-Stack Developer & IT Infrastructure Engineer with 6+ years of experience in banking, enterprise software, and web infrastructure." />
+  <title>Mohamed Houssem Eddine SAIGHI — Full-Stack Developer &amp; Infrastructure Engineer</title>
+  <meta name="description" content="Full-Stack Developer & IT Infrastructure Engineer with 6+ years in banking IT. C#/.NET 8, Node.js, Python, WordPress, Docker, Linux. 99.5% uptime, 40% less manual work, 60% faster deployments." />
+  <meta property="og:title" content="Mohamed Houssem Eddine SAIGHI — Full-Stack Developer" />
+  <meta property="og:description" content="6+ years building enterprise software, automation tools, and high-availability web infrastructure." />
+  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="bg-grid no-print" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
   <header class="topbar no-print">
     <div class="container topbar-inner">
-      <a href="#top" class="brand">MHE<span class="accent">.</span>SAIGHI</a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#summary" data-i18n="nav.summary">Summary</a>
-        <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark">MS</span>
+        <span class="brand-text">SAIGHI<span class="brand-dot">.</span>dev</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#impact" data-i18n="nav.impact">Impact</a>
         <a href="#experience" data-i18n="nav.experience">Experience</a>
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
-        <a href="#certifications" data-i18n="nav.certifications">Certifications</a>
-        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#projects" data-i18n="nav.projects">Case Studies</a>
+        <a href="#skills" data-i18n="nav.skills">Tech Stack</a>
+        <a href="#credentials" data-i18n="nav.credentials">Credentials</a>
+        <a href="#contact" data-i18n="nav.contact">Hire Me</a>
       </nav>
+
       <div class="topbar-actions">
         <div class="lang-switch" role="group" aria-label="Language switcher">
           <button type="button" class="lang-btn active" data-lang="en">EN</button>
           <button type="button" class="lang-btn" data-lang="fr">FR</button>
         </div>
-        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">
-          <span class="theme-icon">◐</span>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" title="Toggle color theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
         </button>
-        <a id="download-pdf" href="CV_Mohamed_Houssem_Eddine_SAIGHI_2026DEC_EN.pdf" download class="btn btn-primary btn-sm" data-i18n="actions.downloadPdf">Download PDF</a>
+        <a id="download-pdf" href="CV_Mohamed_Houssem_Eddine_SAIGHI_2026DEC_EN.pdf" download class="btn btn-primary btn-sm">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span data-i18n="actions.downloadPdf">Download CV</span>
+        </a>
       </div>
     </div>
   </header>
@@ -38,89 +53,160 @@
   <main id="top" class="container">
     <!-- Hero -->
     <section class="hero">
-      <div class="hero-main">
-        <p class="eyebrow" data-i18n="hero.role">Full-Stack Developer &amp; IT Infrastructure Engineer</p>
-        <h1>Mohamed Houssem Eddine SAIGHI</h1>
-        <p class="hero-location" data-i18n="hero.location">Algiers, Algeria</p>
-        <div class="contact-row">
-          <a href="mailto:houssem1996saighi@gmail.com" class="contact-chip">houssem1996saighi@gmail.com</a>
-          <a href="tel:+213799043578" class="contact-chip">+213 799 043 578</a>
-          <a href="https://linkedin.com/in/houssem1996saighi" target="_blank" rel="noopener noreferrer" class="contact-chip">LinkedIn</a>
-          <a href="https://github.com/houssemdub" target="_blank" rel="noopener noreferrer" class="contact-chip">GitHub</a>
-          <a href="https://huggingface.co/spaces/dubdroper/portfolio" target="_blank" rel="noopener noreferrer" class="contact-chip">Portfolio</a>
+      <div class="hero-copy">
+        <div class="availability-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span data-i18n="hero.badge">Open to Full-Stack &amp; Infrastructure Roles</span>
+        </div>
+
+        <h1 class="hero-title" data-i18n="hero.headline">
+          I build enterprise software &amp; resilient infrastructure that scale.
+        </h1>
+
+        <p class="hero-subtitle">
+          <strong>Mohamed Houssem Eddine SAIGHI</strong> — <span data-i18n="hero.sub">Full-Stack Developer &amp; IT Infrastructure Engineer with 6+ years in banking IT. Bridging backend engineering (.NET 8, Node.js, Python, PHP) with production DevOps (Docker, Linux, Nginx, Windows Server).</span>
+        </p>
+
+        <div class="hero-cta-row no-print">
+          <button type="button" id="copy-email-btn" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span data-i18n="actions.copyEmail">Copy Email</span>
+          </button>
+          <a href="#projects" class="btn btn-secondary" data-i18n="actions.viewWork">Explore Case Studies</a>
+          <button type="button" onclick="window.print()" class="btn btn-ghost" data-i18n="actions.print">Print CV</button>
+        </div>
+
+        <div class="hero-meta-row">
+          <span class="meta-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span data-i18n="hero.location">Algiers, Algeria (Remote / Relocation Ready)</span>
+          </span>
+          <a href="tel:+213799043578" class="meta-item meta-link">+213 799 043 578</a>
+          <a href="https://github.com/houssemdub" target="_blank" rel="noopener noreferrer" class="meta-item meta-link">github.com/houssemdub</a>
+          <a href="https://linkedin.com/in/houssem1996saighi" target="_blank" rel="noopener noreferrer" class="meta-item meta-link">LinkedIn</a>
+          <a href="https://huggingface.co/spaces/dubdroper/portfolio" target="_blank" rel="noopener noreferrer" class="meta-item meta-link">Portfolio</a>
         </div>
       </div>
-      <div class="hero-stats">
-        <div class="stat-card">
-          <span class="stat-value">6+</span>
-          <span class="stat-label" data-i18n="stats.years">Years in Banking IT</span>
+
+      <!-- Recruiter Spec Console -->
+      <aside class="spec-panel" aria-label="Candidate profile summary">
+        <div class="spec-header">
+          <div class="spec-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="spec-filename">candidate.profile.json</span>
+          <div class="spec-tabs no-print" role="tablist">
+            <button type="button" class="spec-tab active" data-spec-tab="tldr" role="tab" aria-selected="true" data-i18n="spec.tabTldr">Recruiter TL;DR</button>
+            <button type="button" class="spec-tab" data-spec-tab="stack" role="tab" aria-selected="false" data-i18n="spec.tabStack">Core Stack</button>
+          </div>
         </div>
-        <div class="stat-card">
-          <span class="stat-value">40%</span>
-          <span class="stat-label" data-i18n="stats.manual">Manual Work Reduced</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-value">60%</span>
-          <span class="stat-label" data-i18n="stats.deploy">Faster Deployments</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-value">99.5%</span>
-          <span class="stat-label" data-i18n="stats.uptime">Uptime Maintained</span>
-        </div>
+        <div class="spec-body" id="spec-body"></div>
+      </aside>
+    </section>
+
+    <!-- Measurable Impact Strip -->
+    <section id="impact" class="section">
+      <div class="section-head">
+        <span class="section-kicker" data-i18n="kickers.impact">01 / PROVEN RESULTS</span>
+        <h2 class="section-title" data-i18n="sections.impact">Production Impact at Scale</h2>
       </div>
-    </section>
-
-    <!-- Summary -->
-    <section id="summary" class="section">
-      <h2 class="section-title" data-i18n="sections.summary">Professional Summary</h2>
-      <p class="summary-text" data-i18n="summary.body"></p>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="section">
-      <h2 class="section-title" data-i18n="sections.skills">Core Skills</h2>
-      <div id="skills-grid" class="skills-grid"></div>
+      <div id="impact-grid" class="impact-grid"></div>
     </section>
 
     <!-- Experience -->
     <section id="experience" class="section">
-      <h2 class="section-title" data-i18n="sections.experience">Professional Experience</h2>
-      <div id="experience-list" class="timeline"></div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="section">
-      <h2 class="section-title" data-i18n="sections.projects">Projects</h2>
-      <div id="projects-grid" class="projects-grid"></div>
-    </section>
-
-    <!-- Certifications & Education -->
-    <div class="two-col">
-      <section id="certifications" class="section">
-        <h2 class="section-title" data-i18n="sections.certifications">Certifications &amp; Training</h2>
-        <ul id="certifications-list" class="cert-list"></ul>
-      </section>
-
-      <div>
-        <section id="education" class="section">
-          <h2 class="section-title" data-i18n="sections.education">Education</h2>
-          <div id="education-list" class="edu-list"></div>
-        </section>
-
-        <section id="languages" class="section">
-          <h2 class="section-title" data-i18n="sections.languages">Languages</h2>
-          <ul id="languages-list" class="lang-list"></ul>
-        </section>
+      <div class="section-head">
+        <span class="section-kicker" data-i18n="kickers.experience">02 / CAREER TRACK</span>
+        <h2 class="section-title" data-i18n="sections.experience">Experience &amp; Ownership</h2>
       </div>
-    </div>
+      <div id="experience-list" class="experience-wrap"></div>
+    </section>
+
+    <!-- Projects / Case Studies -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <span class="section-kicker" data-i18n="kickers.projects">03 / SELECTED ENGINEERING</span>
+        <h2 class="section-title" data-i18n="sections.projects">Featured Systems &amp; Case Studies</h2>
+        <p class="section-desc" data-i18n="projects.intro">End-to-end systems architected, built, and shipped—from OCR document pipelines to P2P streaming engines and enterprise WordPress suites.</p>
+      </div>
+      <div id="projects-grid" class="case-grid"></div>
+    </section>
+
+    <!-- Filterable Tech Stack -->
+    <section id="skills" class="section">
+      <div class="section-head section-head-row">
+        <div>
+          <span class="section-kicker" data-i18n="kickers.skills">04 / CAPABILITIES</span>
+          <h2 class="section-title" data-i18n="sections.skills">Technical Arsenal</h2>
+        </div>
+        <div id="skill-filters" class="filter-pills no-print" role="group" aria-label="Filter skills by category"></div>
+      </div>
+      <div id="skills-grid" class="skills-grid"></div>
+    </section>
+
+    <!-- Credentials: Certifications, Education, Languages -->
+    <section id="credentials" class="section">
+      <div class="section-head">
+        <span class="section-kicker" data-i18n="kickers.credentials">05 / CREDENTIALS</span>
+        <h2 class="section-title" data-i18n="sections.credentials">Certifications, Education &amp; Languages</h2>
+      </div>
+      <div class="credentials-layout">
+        <div class="cred-card">
+          <div class="cred-card-head">
+            <h3 data-i18n="sections.certifications">Certifications &amp; Training</h3>
+            <span class="count-badge" id="cert-count">10</span>
+          </div>
+          <ul id="certifications-list" class="cert-list"></ul>
+        </div>
+
+        <div class="cred-side">
+          <div class="cred-card">
+            <h3 data-i18n="sections.education">Education</h3>
+            <div id="education-list" class="edu-list"></div>
+          </div>
+
+          <div class="cred-card">
+            <h3 data-i18n="sections.languages">Languages</h3>
+            <ul id="languages-list" class="lang-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recruiter CTA -->
+    <section id="contact" class="cta-banner no-print">
+      <div class="cta-content">
+        <span class="section-kicker" data-i18n="kickers.contact">06 / NEXT STEP</span>
+        <h2 data-i18n="cta.title">Looking for a Full-Stack Engineer who owns the entire lifecycle?</h2>
+        <p data-i18n="cta.body">From database design and API architecture to Dockerized CI/CD and production Linux/Windows servers—let's discuss how I can add immediate value to your team.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="mailto:houssem1996saighi@gmail.com" class="btn btn-primary" data-i18n="cta.emailBtn">Email houssem1996saighi@gmail.com</a>
+        <a id="cta-pdf-link" href="CV_Mohamed_Houssem_Eddine_SAIGHI_2026DEC_EN.pdf" download class="btn btn-secondary" data-i18n="actions.downloadPdf">Download CV</a>
+      </div>
+    </section>
   </main>
 
   <footer class="footer no-print">
     <div class="container footer-inner">
-      <span>Mohamed Houssem Eddine SAIGHI</span>
-      <button type="button" onclick="window.print()" class="btn btn-ghost btn-sm" data-i18n="actions.print">Print / Save as PDF</button>
+      <span>Mohamed Houssem Eddine SAIGHI · <span data-i18n="footer.note">Built with zero frameworks, deployed on GitHub Pages</span></span>
+      <div class="footer-links">
+        <a href="https://github.com/houssemdub" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/houssem1996saighi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://huggingface.co/spaces/dubdroper/portfolio" target="_blank" rel="noopener noreferrer">Portfolio</a>
+      </div>
     </div>
   </footer>
+
+  <!-- Project Deep-Dive Modal -->
+  <div id="project-modal" class="modal no-print" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast no-print" role="status" aria-live="polite" hidden></div>
 
   <script src="app.js"></script>
 </body>

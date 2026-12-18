@@ -1,8 +1,17 @@
-# Mohamed Houssem Eddine SAIGHI — Full-Stack Developer & Infrastructure Engineer
+<p align="center">
+  <img src="assets/logo.png" alt="HOUSSEM.dev Logo" width="110" />
+</p>
 
-A high-impact, bilingual (**English / French**) interactive resume and engineering portfolio built with vanilla HTML, CSS, and JavaScript, deployed on **GitHub Pages**.
+<h1 align="center">Mohamed Houssem Eddine SAIGHI</h1>
+<p align="center"><strong>Full-Stack Developer &amp; IT Infrastructure Engineer</strong></p>
 
-🌐 **Live Site**: https://houssemdub.github.io/my-cv-repo/
+<p align="center">
+  <a href="https://houssemdub.github.io/my-cv-repo/"><strong>🌐 Live Interactive CV</strong></a>
+</p>
+
+---
+
+A high-impact, bilingual (**English / French**) interactive resume built with vanilla HTML, CSS, and JavaScript, deployed on **GitHub Pages**.
 
 ## Highlights
 
@@ -18,6 +27,10 @@ A high-impact, bilingual (**English / French**) interactive resume and engineeri
 .
 ├── .github/workflows/deploy.yml                 # GitHub Pages deployment workflow
 ├── .nojekyll                                    # Bypass Jekyll processing
+├── assets/
+│   ├── logo.png                                 # Brand logo (256x256)
+│   ├── favicon.png                              # Browser favicon (64x64)
+│   └── apple-touch-icon.png                     # Touch icon (180x180)
 ├── index.html                                   # Semantic page structure & modal
 ├── styles.css                                   # Editorial dark/light design system & print styles
 ├── app.js                                       # Bilingual data, filters, spec tabs & modal logic

@@ -244,7 +244,7 @@ const CV_DATA = {
       "nav.projects": "Projets",
       "nav.skills": "Stack",
       "nav.credentials": "Diplômes",
-      "nav.contact": "Contact",
+      "nav.contact": "Me recruter",
       "actions.downloadPdf": "Télécharger CV",
       "actions.copyEmail": "Copier l'email",
       "actions.viewWork": "Voir les Projets",

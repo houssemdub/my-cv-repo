@@ -56,6 +56,7 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   position: relative;
+  overflow-x: clip;
 }
 
 .scroll-progress {
@@ -285,6 +286,70 @@ body {
 .btn-ghost:hover {
   color: var(--text);
   border-color: var(--border-strong);
+}
+
+/* Hire Me intermittent attention animation */
+@keyframes hireNudge {
+  0%, 76%, 100% {
+    transform: translateY(0) scale(1);
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 0%, transparent);
+  }
+  81% {
+    transform: translateY(-2px) scale(1.04);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 32%, transparent);
+  }
+  85% {
+    transform: translateY(0) rotate(-2deg) scale(1.03);
+  }
+  89% {
+    transform: translateY(-1px) rotate(2deg) scale(1.03);
+    box-shadow: 0 0 0 7px color-mix(in srgb, var(--accent) 0%, transparent);
+  }
+  93% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes hireShimmer {
+  0%, 78% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  94%, 100% {
+    transform: translateX(240%) skewX(-20deg);
+  }
+}
+
+.hire-btn {
+  position: relative;
+  overflow: hidden;
+  animation: hireNudge 5.5s ease-in-out infinite;
+}
+
+.hire-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.38),
+    transparent
+  );
+  pointer-events: none;
+  animation: hireShimmer 5.5s ease-in-out infinite;
+}
+
+.hire-btn:hover,
+.hire-btn:focus-visible {
+  animation-play-state: paused;
+}
+
+.hire-btn:hover::after,
+.hire-btn:focus-visible::after {
+  animation-play-state: paused;
 }
 
 /* Hero */
@@ -1216,7 +1281,9 @@ body {
   .modal-backdrop,
   .modal-panel,
   .toast,
-  .pulse-dot {
+  .pulse-dot,
+  .hire-btn,
+  .hire-btn::after {
     animation: none !important;
   }
 
@@ -1232,6 +1299,26 @@ body {
 }
 
 /* Responsive */
+.hero-copy,
+.spec-panel,
+.impact-card,
+.exp-card,
+.case-card,
+.skill-group,
+.cred-card {
+  min-width: 0;
+}
+
+@media (max-width: 1024px) {
+  .nav-links {
+    gap: 1rem;
+  }
+
+  .hero {
+    gap: 1.75rem;
+  }
+}
+
 @media (max-width: 960px) {
   .nav-links {
     display: none;
@@ -1239,7 +1326,7 @@ body {
 
   .hero {
     grid-template-columns: 1fr;
-    padding: 2.5rem 0 2rem;
+    padding: 2.25rem 0 2rem;
   }
 
   .impact-grid {
@@ -1254,14 +1341,85 @@ body {
   }
 }
 
+@media (max-width: 640px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .topbar-inner {
+    height: 58px;
+    gap: 0.5rem;
+  }
+
+  .pdf-nav-label {
+    display: none;
+  }
+
+  .pdf-nav-btn {
+    padding: 0.42rem 0.55rem;
+  }
+
+  .section {
+    padding: 2.25rem 0;
+  }
+
+  .cta-banner {
+    padding: 1.35rem;
+    margin-top: 2.25rem;
+  }
+
+  .modal-panel {
+    padding: 1.25rem;
+  }
+
+  .cert-item {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+}
+
 @media (max-width: 560px) {
   .impact-grid {
     grid-template-columns: 1fr;
   }
 
+  .spec-header {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
   .spec-row {
     grid-template-columns: 1fr;
     gap: 0.15rem;
+  }
+
+  .hero-cta-row .btn,
+  .cta-actions .btn {
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 400px) {
+  .brand-mark {
+    display: none;
+  }
+
+  .brand-text {
+    font-size: 0.88rem;
+  }
+
+  .topbar-actions {
+    gap: 0.35rem;
+  }
+
+  .hire-btn {
+    padding: 0.4rem 0.62rem;
+    font-size: 0.76rem;
+  }
+
+  .icon-btn {
+    width: 30px;
+    height: 30px;
   }
 }
 

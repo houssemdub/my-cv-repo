@@ -302,7 +302,7 @@ const CV_DATA = {
       "spec.tabStack": "Stack Principal",
       "kickers.impact": "01 / RÉSULTATS PROUVÉS",
       "sections.impact": "Impact Mesurable en Production",
-      "quote.text": "« On ne confie pas un nombre illimité de tokens à un LLM à plusieurs millions de dollars en attendant un miracle. Ce n'est pas l'outil qui bâtit le chef-d'œuvre, c'est l'expérience. »",
+      "quote.text": "« On ne confie pas des tokens illimités sur un LLM à plusieurs millions de dollars à un singe en espérant un miracle. Ce n’est pas l’outil qui fait le chef-d’œuvre, c’est l’expérience. »",
       "kickers.experience": "02 / PARCOURS",
       "sections.experience": "Expérience & Responsabilités",
       "kickers.projects": "03 / RÉALISATIONS CLÉS",

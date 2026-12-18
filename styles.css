@@ -666,6 +666,32 @@ body {
   margin: 0;
 }
 
+/* Engineering Philosophy Quote */
+.quote-strip {
+  margin: 1.5rem 0 0;
+  padding: 1.25rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+}
+
+.quote-text {
+  margin: 0 0 0.55rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--text);
+  font-style: italic;
+}
+
+.quote-author {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.76rem;
+  color: var(--accent-text);
+  letter-spacing: 0.02em;
+}
+
 /* Experience */
 .exp-card {
   background: var(--surface);

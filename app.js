@@ -165,28 +165,40 @@ const CV_DATA = {
     ],
     openSource: [
       {
-        name: "waraqa",
-        lang: "Python · ONNX",
-        url: "https://github.com/houssemdub/waraqa",
-        desc: "Fast, offline Arabic OCR for modern and classical (turath) printed books — 24 MB ONNX on CPU."
+        name: "EvoScrapper",
+        lang: "Python · FastAPI · P2P",
+        url: "https://github.com/houssemdub/EvoScrapper",
+        desc: "High-performance, fault-tolerant P2P streaming, torrent indexer & real-time subtitle synchronization platform."
       },
       {
-        name: "dhikr-dawn-theme",
-        lang: "WordPress · PHP",
-        url: "https://github.com/houssemdub/dhikr-dawn-theme",
-        desc: "Full-featured Islamic companion & sanctuary WordPress theme with real-time prayer times, audio & Qibla compass."
+        name: "red-scarf-superhuman",
+        lang: "TypeScript · Simulation",
+        url: "https://github.com/houssemdub/red-scarf-superhuman",
+        desc: "2D cellular-automata superhuman sandbox featuring 54 materials, 29 powers, AI clone, 12+ biomes & dynamic wind/sky VFX."
       },
       {
-        name: "cap",
-        lang: "Security · Self-Hosted",
-        url: "https://github.com/houssemdub/cap",
-        desc: "Privacy-first, open-source and self-hosted CAPTCHA alternative with PoW and instrumentation challenges."
+        name: "SpriteFXGen",
+        lang: "Python · Graphics Pipeline",
+        url: "https://github.com/houssemdub/SpriteFXGen",
+        desc: "Local-first sprite, procedural VFX, and texture atlas generation pipeline."
       },
       {
-        name: "algeria-cities",
-        lang: "JSON · CSV · PHP",
-        url: "https://github.com/houssemdub/algeria-cities",
-        desc: "Complete Algerian provinces and cities dataset structured for instant use across CSV, XLSX, PHP, and JSON."
+        name: "WinSweep",
+        lang: "PowerShell · WPF GUI",
+        url: "https://github.com/houssemdub/WinSweep",
+        desc: "Browser-safe Windows system, log, cache, and privacy cleaner built with a native PowerShell WPF interface."
+      },
+      {
+        name: "islamic-apis",
+        lang: "API Registry · Hub",
+        url: "https://github.com/houssemdub/islamic-apis",
+        desc: "Comprehensive curated registry and developer hub of authentic Islamic APIs, SDKs, and structured datasets."
+      },
+      {
+        name: "Engineer-Fusion-Skill",
+        lang: "JavaScript · AI Tooling",
+        url: "https://github.com/houssemdub/Engineer-Fusion-Skill",
+        desc: "AI coding agent framework combining TDD/spec discipline, context compression, and STRIDE security auditing."
       }
     ],
     skillFilters: [
@@ -446,28 +458,40 @@ const CV_DATA = {
     ],
     openSource: [
       {
-        name: "waraqa",
-        lang: "Python · ONNX",
-        url: "https://github.com/houssemdub/waraqa",
-        desc: "OCR arabe hors-ligne rapide pour livres modernes et classiques (turath) — modèle ONNX de 24 Mo sur CPU."
+        name: "EvoScrapper",
+        lang: "Python · FastAPI · P2P",
+        url: "https://github.com/houssemdub/EvoScrapper",
+        desc: "Plateforme haute performance d'indexation et de streaming P2P tolérante aux pannes avec synchronisation de sous-titres."
       },
       {
-        name: "dhikr-dawn-theme",
-        lang: "WordPress · PHP",
-        url: "https://github.com/houssemdub/dhikr-dawn-theme",
-        desc: "Thème WordPress complet avec horaires de prière en temps réel, audio Coran et boussole Qibla."
+        name: "red-scarf-superhuman",
+        lang: "TypeScript · Simulation",
+        url: "https://github.com/houssemdub/red-scarf-superhuman",
+        desc: "Bac à sable 2D par automates cellulaires : 54 matériaux, 29 pouvoirs, clone IA, 12+ biomes et effets météo dynamiques."
       },
       {
-        name: "cap",
-        lang: "Sécurité · Auto-hébergé",
-        url: "https://github.com/houssemdub/cap",
-        desc: "Alternative CAPTCHA open-source et auto-hébergée axée sur la confidentialité (Proof-of-Work)."
+        name: "SpriteFXGen",
+        lang: "Python · Pipeline Graphique",
+        url: "https://github.com/houssemdub/SpriteFXGen",
+        desc: "Pipeline local-first de génération de sprites, d'effets VFX procéduraux et d'atlas de textures."
       },
       {
-        name: "algeria-cities",
-        lang: "JSON · CSV · PHP",
-        url: "https://github.com/houssemdub/algeria-cities",
-        desc: "Base officielle complète des wilayas et communes d'Algérie en formats CSV, XLSX, PHP et JSON."
+        name: "WinSweep",
+        lang: "PowerShell · Interface WPF",
+        url: "https://github.com/houssemdub/WinSweep",
+        desc: "Utilitaire Windows de nettoyage système, journaux, caches et vie privée avec interface graphique PowerShell WPF."
+      },
+      {
+        name: "islamic-apis",
+        lang: "Registre API · Hub",
+        url: "https://github.com/houssemdub/islamic-apis",
+        desc: "Répertoire curaté et hub développeur d'APIs, SDKs et jeux de données islamiques authentifiés."
+      },
+      {
+        name: "Engineer-Fusion-Skill",
+        lang: "JavaScript · Outillage IA",
+        url: "https://github.com/houssemdub/Engineer-Fusion-Skill",
+        desc: "Framework de compétences pour agents IA combinant TDD/specs, compression de contexte et audit sécurité STRIDE."
       }
     ],
     skillFilters: [

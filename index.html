@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Houssem Eddine SAIGHI — Full-Stack Developer</title>
+  <meta name="description" content="Full-Stack Developer & IT Infrastructure Engineer with 6+ years of experience in banking, enterprise software, and web infrastructure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar no-print">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">MHE<span class="accent">.</span>SAIGHI</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#summary" data-i18n="nav.summary">Summary</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#certifications" data-i18n="nav.certifications">Certifications</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+      </nav>
+      <div class="topbar-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="fr">FR</button>
+        </div>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">
+          <span class="theme-icon">◐</span>
+        </button>
+        <a id="download-pdf" href="CV_Mohamed_Houssem_Eddine_SAIGHI_2026DEC_EN.pdf" download class="btn btn-primary btn-sm" data-i18n="actions.downloadPdf">Download PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-main">
+        <p class="eyebrow" data-i18n="hero.role">Full-Stack Developer &amp; IT Infrastructure Engineer</p>
+        <h1>Mohamed Houssem Eddine SAIGHI</h1>
+        <p class="hero-location" data-i18n="hero.location">Algiers, Algeria</p>
+        <div class="contact-row">
+          <a href="mailto:houssem1996saighi@gmail.com" class="contact-chip">houssem1996saighi@gmail.com</a>
+          <a href="tel:+213799043578" class="contact-chip">+213 799 043 578</a>
+          <a href="https://linkedin.com/in/houssem1996saighi" target="_blank" rel="noopener noreferrer" class="contact-chip">LinkedIn</a>
+          <a href="https://github.com/houssemdub" target="_blank" rel="noopener noreferrer" class="contact-chip">GitHub</a>
+          <a href="https://huggingface.co/spaces/dubdroper/portfolio" target="_blank" rel="noopener noreferrer" class="contact-chip">Portfolio</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-value">6+</span>
+          <span class="stat-label" data-i18n="stats.years">Years in Banking IT</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">40%</span>
+          <span class="stat-label" data-i18n="stats.manual">Manual Work Reduced</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">60%</span>
+          <span class="stat-label" data-i18n="stats.deploy">Faster Deployments</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">99.5%</span>
+          <span class="stat-label" data-i18n="stats.uptime">Uptime Maintained</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Summary -->
+    <section id="summary" class="section">
+      <h2 class="section-title" data-i18n="sections.summary">Professional Summary</h2>
+      <p class="summary-text" data-i18n="summary.body"></p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <h2 class="section-title" data-i18n="sections.skills">Core Skills</h2>
+      <div id="skills-grid" class="skills-grid"></div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <h2 class="section-title" data-i18n="sections.experience">Professional Experience</h2>
+      <div id="experience-list" class="timeline"></div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2 class="section-title" data-i18n="sections.projects">Projects</h2>
+      <div id="projects-grid" class="projects-grid"></div>
+    </section>
+
+    <!-- Certifications & Education -->
+    <div class="two-col">
+      <section id="certifications" class="section">
+        <h2 class="section-title" data-i18n="sections.certifications">Certifications &amp; Training</h2>
+        <ul id="certifications-list" class="cert-list"></ul>
+      </section>
+
+      <div>
+        <section id="education" class="section">
+          <h2 class="section-title" data-i18n="sections.education">Education</h2>
+          <div id="education-list" class="edu-list"></div>
+        </section>
+
+        <section id="languages" class="section">
+          <h2 class="section-title" data-i18n="sections.languages">Languages</h2>
+          <ul id="languages-list" class="lang-list"></ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <span>Mohamed Houssem Eddine SAIGHI</span>
+      <button type="button" onclick="window.print()" class="btn btn-ghost btn-sm" data-i18n="actions.print">Print / Save as PDF</button>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

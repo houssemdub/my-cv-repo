@@ -477,9 +477,10 @@ let currentLang = localStorage.getItem("cv-lang") || "en";
 let currentSpecTab = "tldr";
 let currentSkillFilter = "all";
 
-function renderSpecPanel(data) {
+function renderSpecPanel(data, animate = false) {
   const rows = data.specTabs[currentSpecTab] || data.specTabs.tldr;
-  document.getElementById("spec-body").innerHTML = rows
+  const specBody = document.getElementById("spec-body");
+  specBody.innerHTML = rows
     .map(
       (r) => `
       <div class="spec-row">
@@ -488,6 +489,11 @@ function renderSpecPanel(data) {
       </div>`
     )
     .join("");
+  if (animate) {
+    specBody.classList.remove("animate-swap");
+    void specBody.offsetWidth;
+    specBody.classList.add("animate-swap");
+  }
 }
 
 function renderSkills(data) {
@@ -507,8 +513,8 @@ function renderSkills(data) {
 
   document.getElementById("skills-grid").innerHTML = groups
     .map(
-      (g) => `
-      <div class="skill-group">
+      (g, i) => `
+      <div class="skill-group spotlight-card reveal" style="--reveal-delay:${i * 75}ms">
         <h3>${g.title}</h3>
         <div class="skill-items">
           ${g.items
@@ -526,6 +532,7 @@ function renderSkills(data) {
     btn.addEventListener("click", () => {
       currentSkillFilter = btn.dataset.skillFilter;
       renderSkills(CV_DATA[currentLang]);
+      refreshMotion();
     });
   });
 }
@@ -604,9 +611,9 @@ function renderCV(lang) {
 
   document.getElementById("impact-grid").innerHTML = data.impacts
     .map(
-      (item) => `
-      <article class="impact-card">
-        <div class="impact-metric">${item.metric}</div>
+      (item, i) => `
+      <article class="impact-card spotlight-card reveal" style="--reveal-delay:${i * 75}ms">
+        <div class="impact-metric" data-metric="${item.metric}">${item.metric}</div>
         <div class="impact-label">${item.label}</div>
         <p class="impact-detail">${item.detail}</p>
       </article>`
@@ -615,7 +622,7 @@ function renderCV(lang) {
 
   const exp = data.experience;
   document.getElementById("experience-list").innerHTML = `
-    <article class="exp-card">
+    <article class="exp-card reveal">
       <div class="exp-top">
         <div>
           <h3 class="exp-role">${exp.role}</h3>
@@ -626,8 +633,8 @@ function renderCV(lang) {
       <div class="exp-pillars">
         ${exp.pillars
           .map(
-            (p) => `
-          <div class="pillar-item">
+            (p, i) => `
+          <div class="pillar-item reveal" style="--reveal-delay:${i * 70}ms">
             <span class="pillar-tag">${p.tag}</span>
             <p>${p.text}</p>
           </div>`
@@ -638,8 +645,8 @@ function renderCV(lang) {
 
   document.getElementById("projects-grid").innerHTML = data.projects
     .map(
-      (proj) => `
-      <article class="case-card">
+      (proj, i) => `
+      <article class="case-card spotlight-card reveal" style="--reveal-delay:${i * 90}ms">
         <div>
           <span class="case-type">${proj.type}</span>
           <h3>${proj.title}</h3>
@@ -703,6 +710,106 @@ function renderCV(lang) {
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.lang === lang);
   });
+
+  document.querySelectorAll(".section-head, .cred-card, .cta-banner").forEach((el) => {
+    el.classList.add("reveal");
+  });
+  document.querySelectorAll(".spec-panel").forEach((el) => {
+    el.classList.add("spotlight-card");
+  });
+
+  refreshMotion();
+}
+
+function animateMetricText(el, finalText) {
+  const match = finalText.match(/^([^\d]*)(\d+(?:[.,]\d+)?)(.*)$/);
+  if (!match || finalText.includes("→")) return;
+  const [, prefix, numStr, suffix] = match;
+  const decimalSep = numStr.includes(",") ? "," : numStr.includes(".") ? "." : "";
+  const decimals = decimalSep ? numStr.split(decimalSep)[1].length : 0;
+  const target = parseFloat(numStr.replace(",", "."));
+  const duration = 900;
+  const start = performance.now();
+
+  function tick(now) {
+    const progress = Math.min((now - start) / duration, 1);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    const val = (target * eased).toFixed(decimals);
+    el.textContent = `${prefix}${decimalSep === "," ? val.replace(".", ",") : val}${suffix}`;
+    if (progress < 1) requestAnimationFrame(tick);
+    else el.textContent = finalText;
+  }
+
+  requestAnimationFrame(tick);
+}
+
+let revealObserver;
+
+function refreshMotion() {
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  document.querySelectorAll(".spotlight-card").forEach((card) => {
+    if (card.dataset.spotlightBound) return;
+    card.dataset.spotlightBound = "1";
+    card.addEventListener("mousemove", (e) => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+      card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+    });
+  });
+
+  const revealEls = document.querySelectorAll(".reveal");
+  if (reduced || !("IntersectionObserver" in window)) {
+    revealEls.forEach((el) => el.classList.add("is-visible"));
+    return;
+  }
+
+  if (revealObserver) revealObserver.disconnect();
+  revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-visible");
+        const metricEl = entry.target.querySelector(".impact-metric[data-metric]");
+        if (metricEl && !metricEl.dataset.counted) {
+          metricEl.dataset.counted = "1";
+          animateMetricText(metricEl, metricEl.dataset.metric);
+        }
+        revealObserver.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+  );
+
+  revealEls.forEach((el) => revealObserver.observe(el));
+}
+
+function initScrollChrome() {
+  const bar = document.getElementById("scroll-progress");
+  const navLinks = Array.from(document.querySelectorAll(".nav-links a[href^='#']"));
+  const sections = navLinks
+    .map((a) => document.querySelector(a.getAttribute("href")))
+    .filter(Boolean);
+
+  function onScroll() {
+    const doc = document.documentElement;
+    const maxScroll = doc.scrollHeight - window.innerHeight;
+    if (bar && maxScroll > 0) {
+      bar.style.width = `${Math.min((window.scrollY / maxScroll) * 100, 100)}%`;
+    }
+
+    const offset = window.scrollY + 140;
+    let activeId = "";
+    for (const sec of sections) {
+      if (sec.offsetTop <= offset) activeId = sec.id;
+    }
+    navLinks.forEach((a) => {
+      a.classList.toggle("active", a.getAttribute("href") === `#${activeId}`);
+    });
+  }
+
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
 }
 
 function initTheme() {
@@ -719,6 +826,7 @@ function initTheme() {
 
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();
+  initScrollChrome();
   renderCV(currentLang);
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
@@ -737,7 +845,7 @@ document.addEventListener("DOMContentLoaded", () => {
         t.classList.toggle("active", active);
         t.setAttribute("aria-selected", String(active));
       });
-      renderSpecPanel(CV_DATA[currentLang]);
+      renderSpecPanel(CV_DATA[currentLang], true);
     });
   });
 

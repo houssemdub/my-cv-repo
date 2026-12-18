@@ -44,16 +44,20 @@ const CV_DATA = {
       "modal.architecture": "Architecture & Engineering",
       "modal.impact": "Delivered Outcomes",
       "modal.stack": "Technologies Used",
-      "case.inspect": "Architecture Deep-Dive →"
+      "case.inspect": "Architecture Deep-Dive →",
+      "case.source": "GitHub Repo ↗",
+      "oss.title": "Open-Source & Public Engineering",
+      "oss.sub": "Selected public repositories on GitHub demonstrating systems, AI/OCR, and full-stack breadth.",
+      "oss.viewAll": "All GitHub Repos →"
     },
     specTabs: {
       tldr: [
         { k: "Experience", v: "6+ years in mission-critical Banking IT", hi: true },
         { k: "Primary Role", v: "Full-Stack Developer" },
+        { k: "Availability", v: "Open to Full-Stack roles · Remote / Relocation", hi: true },
         { k: "Scale Served", v: "500+ internal staff · 10,000+ monthly visitors" },
         { k: "Top Wins", v: "-40% manual work · -60% deploy time · 99.5% uptime", hi: true },
-        { k: "Languages", v: "Arabic (Native) · French & English (Pro)" },
-        { k: "Work Style", v: "Agile sprints, code reviews, sole infra owner" }
+        { k: "Languages", v: "Arabic (Native) · French & English (Pro)" }
       ],
       stack: [
         { k: "Backend", v: "C# (.NET 8), VB.NET, Node.js (Express v5), Python (FastAPI), PHP, Java (Spring Boot)", hi: true },
@@ -86,7 +90,7 @@ const CV_DATA = {
       }
     ],
     experience: {
-      role: "IT Infrastructure Engineer & Full-Stack Developer",
+      role: "Full-Stack Developer & IT Infrastructure Engineer",
       company: "Al Salam Bank Algeria — Dely Ibrahim, Algiers, Algeria",
       period: "March 2020 – Present",
       pillars: [
@@ -128,6 +132,7 @@ const CV_DATA = {
         id: "evoscrapper",
         type: "ASYNC & STREAMING",
         title: "EvoScrapper — Indexing & P2P Streaming Platform",
+        repo: "https://github.com/houssemdub/EvoScrapper",
         summary: "High-concurrency media indexing backend paired with a real-time P2P streaming engine, custom video player, and subtitle sync.",
         flow: ["FastAPI Async", "Node.js Bridge", "P2P Engine", "Video + Sub Sync"],
         tech: ["Python", "FastAPI", "Node.js", "JavaScript (ES6+)", "RESTful APIs", "HTML5/CSS3"],
@@ -154,40 +159,77 @@ const CV_DATA = {
         outcome: "Streamlined bilingual candidate intake and protected commercial software distributions inside a unified WordPress admin."
       }
     ],
+    openSource: [
+      {
+        name: "waraqa",
+        lang: "Python · ONNX",
+        url: "https://github.com/houssemdub/waraqa",
+        desc: "Fast, offline Arabic OCR for modern and classical (turath) printed books — 24 MB ONNX on CPU."
+      },
+      {
+        name: "dhikr-dawn-theme",
+        lang: "WordPress · PHP",
+        url: "https://github.com/houssemdub/dhikr-dawn-theme",
+        desc: "Full-featured Islamic companion & sanctuary WordPress theme with real-time prayer times, audio & Qibla compass."
+      },
+      {
+        name: "cap",
+        lang: "Security · Self-Hosted",
+        url: "https://github.com/houssemdub/cap",
+        desc: "Privacy-first, open-source and self-hosted CAPTCHA alternative with PoW and instrumentation challenges."
+      },
+      {
+        name: "algeria-cities",
+        lang: "JSON · CSV · PHP",
+        url: "https://github.com/houssemdub/algeria-cities",
+        desc: "Complete Algerian provinces and cities dataset structured for instant use across CSV, XLSX, PHP, and JSON."
+      }
+    ],
     skillFilters: [
       { id: "all", label: "All Capabilities" },
-      { id: "backend", label: "Backend & Systems" },
-      { id: "web", label: "Web, CMS & AI/OCR" },
-      { id: "devops", label: "DevOps & Infrastructure" }
+      { id: "backend", label: "Backend & APIs" },
+      { id: "web", label: "Frontend & CMS" },
+      { id: "data", label: "Databases & AI/OCR" },
+      { id: "devops", label: "DevOps & Infra" }
     ],
     skills: [
       {
         category: "backend",
-        title: "Languages & Backend Frameworks",
+        title: "Backend & API Engineering",
         items: [
           { name: "C# / .NET 8", core: true },
           { name: "Node.js (Express v5)", core: true },
           { name: "Python (FastAPI)", core: true },
           { name: "PHP", core: true },
+          { name: "RESTful APIs", core: true },
           { name: "VB.NET", core: false },
           { name: ".NET Framework", core: false },
           { name: "Java / Spring Boot", core: false },
-          { name: "PowerShell", core: false },
-          { name: "Bash", core: false }
+          { name: "PowerShell & Bash", core: false }
         ]
       },
       {
         category: "web",
-        title: "Web, CMS & Data Pipelines",
+        title: "Frontend, UI & CMS Engineering",
         items: [
           { name: "JavaScript (ES6+)", core: true },
-          { name: "WordPress Custom Dev", core: true },
-          { name: "RESTful APIs", core: true },
-          { name: "Tailwind CSS", core: false },
-          { name: "HTML5 / CSS3", core: false },
-          { name: "WooCommerce", core: false },
-          { name: "Tesseract.js / PaddleOCR", core: true },
-          { name: "SQLite / MySQL", core: false }
+          { name: "HTML5 / CSS3", core: true },
+          { name: "Tailwind CSS", core: true },
+          { name: "WordPress Plugins & Themes", core: true },
+          { name: "Responsive & RTL UI", core: true },
+          { name: "WooCommerce", core: false }
+        ]
+      },
+      {
+        category: "data",
+        title: "Databases, OCR & App Security",
+        items: [
+          { name: "SQLite (Full-Text Search)", core: true },
+          { name: "MySQL", core: true },
+          { name: "Database Schema Design", core: true },
+          { name: "Tesseract.js & PaddleOCR", core: true },
+          { name: "RBAC & Audit Logging", core: true },
+          { name: "SSL/TLS Automation", core: false }
         ]
       },
       {
@@ -279,16 +321,20 @@ const CV_DATA = {
       "modal.architecture": "Architecture & Choix Techniques",
       "modal.impact": "Résultats Livrés",
       "modal.stack": "Technologies Utilisées",
-      "case.inspect": "Détails techniques →"
+      "case.inspect": "Détails techniques →",
+      "case.source": "Code GitHub ↗",
+      "oss.title": "Open-Source & Projets Publics",
+      "oss.sub": "Dépôts GitHub sélectionnés illustrant mon expertise systèmes, IA/OCR et Full-Stack.",
+      "oss.viewAll": "Tous les dépôts GitHub →"
     },
     specTabs: {
       tldr: [
         { k: "Expérience", v: "6+ ans en IT Bancaire critique", hi: true },
         { k: "Poste Cible", v: "Développeur Full-Stack" },
+        { k: "Disponibilité", v: "Ouvert aux postes Full-Stack · Télétravail / Mobilité", hi: true },
         { k: "Échelle", v: "500+ collaborateurs · 10 000+ visiteurs/mois" },
         { k: "Impact Clé", v: "-40 % manuel · -60 % déploiement · 99,5 % SLA", hi: true },
-        { k: "Langues", v: "Arabe (Natif) · Français & Anglais (Pro)" },
-        { k: "Méthode", v: "Sprints Agile, revues de code, docs techniques" }
+        { k: "Langues", v: "Arabe (Natif) · Français & Anglais (Pro)" }
       ],
       stack: [
         { k: "Backend", v: "C# (.NET 8), VB.NET, Node.js (Express v5), Python (FastAPI), PHP, Java (Spring Boot)", hi: true },
@@ -321,7 +367,7 @@ const CV_DATA = {
       }
     ],
     experience: {
-      role: "Ingénieur Infrastructure IT & Développeur Full-Stack",
+      role: "Développeur Full-Stack & Ingénieur Infrastructure IT",
       company: "Al Salam Bank Algeria — Dely Ibrahim, Alger, Algérie",
       period: "Mars 2020 – Présent",
       pillars: [
@@ -363,6 +409,7 @@ const CV_DATA = {
         id: "evoscrapper",
         type: "ASYNCHRONE & STREAMING",
         title: "EvoScrapper — Indexation & Streaming P2P",
+        repo: "https://github.com/houssemdub/EvoScrapper",
         summary: "Backend API asynchrone couplé à un moteur de streaming P2P temps réel avec lecteur vidéo personnalisé et synchronisation de sous-titres.",
         flow: ["FastAPI Async", "Passerelle Node.js", "Moteur P2P", "Lecteur + Sous-titres"],
         tech: ["Python", "FastAPI", "Node.js", "JavaScript (ES6+)", "APIs RESTful", "HTML5/CSS3"],
@@ -389,45 +436,82 @@ const CV_DATA = {
         outcome: "Processus de candidature bilingue fluidifié et distribution logicielle sécurisée depuis un back-office unifié."
       }
     ],
+    openSource: [
+      {
+        name: "waraqa",
+        lang: "Python · ONNX",
+        url: "https://github.com/houssemdub/waraqa",
+        desc: "OCR arabe hors-ligne rapide pour livres modernes et classiques (turath) — modèle ONNX de 24 Mo sur CPU."
+      },
+      {
+        name: "dhikr-dawn-theme",
+        lang: "WordPress · PHP",
+        url: "https://github.com/houssemdub/dhikr-dawn-theme",
+        desc: "Thème WordPress complet avec horaires de prière en temps réel, audio Coran et boussole Qibla."
+      },
+      {
+        name: "cap",
+        lang: "Sécurité · Auto-hébergé",
+        url: "https://github.com/houssemdub/cap",
+        desc: "Alternative CAPTCHA open-source et auto-hébergée axée sur la confidentialité (Proof-of-Work)."
+      },
+      {
+        name: "algeria-cities",
+        lang: "JSON · CSV · PHP",
+        url: "https://github.com/houssemdub/algeria-cities",
+        desc: "Base officielle complète des wilayas et communes d'Algérie en formats CSV, XLSX, PHP et JSON."
+      }
+    ],
     skillFilters: [
       { id: "all", label: "Tout voir" },
-      { id: "backend", label: "Backend & Systèmes" },
-      { id: "web", label: "Web, CMS & OCR" },
-      { id: "devops", label: "DevOps & Infrastructure" }
+      { id: "backend", label: "Backend & APIs" },
+      { id: "web", label: "Frontend & CMS" },
+      { id: "data", label: "Bases de données & OCR" },
+      { id: "devops", label: "DevOps & Infra" }
     ],
     skills: [
       {
         category: "backend",
-        title: "Langages & Frameworks Backend",
+        title: "Backend & Conception d'APIs",
         items: [
           { name: "C# / .NET 8", core: true },
           { name: "Node.js (Express v5)", core: true },
           { name: "Python (FastAPI)", core: true },
           { name: "PHP", core: true },
+          { name: "APIs RESTful", core: true },
           { name: "VB.NET", core: false },
           { name: ".NET Framework", core: false },
           { name: "Java / Spring Boot", core: false },
-          { name: "PowerShell", core: false },
-          { name: "Bash", core: false }
+          { name: "PowerShell & Bash", core: false }
         ]
       },
       {
         category: "web",
-        title: "Web, CMS & Pipelines OCR",
+        title: "Frontend, UI & CMS Sur Mesure",
         items: [
           { name: "JavaScript (ES6+)", core: true },
-          { name: "WordPress Sur Mesure", core: true },
-          { name: "APIs RESTful", core: true },
-          { name: "Tailwind CSS", core: false },
-          { name: "HTML5 / CSS3", core: false },
-          { name: "WooCommerce", core: false },
-          { name: "Tesseract.js / PaddleOCR", core: true },
-          { name: "SQLite / MySQL", core: false }
+          { name: "HTML5 / CSS3", core: true },
+          { name: "Tailwind CSS", core: true },
+          { name: "Plugins & Thèmes WordPress", core: true },
+          { name: "Interfaces Responsive & RTL", core: true },
+          { name: "WooCommerce", core: false }
+        ]
+      },
+      {
+        category: "data",
+        title: "Bases de Données, OCR & Sécurité",
+        items: [
+          { name: "SQLite (Recherche Plein Texte)", core: true },
+          { name: "MySQL", core: true },
+          { name: "Modélisation SQL", core: true },
+          { name: "Tesseract.js & PaddleOCR", core: true },
+          { name: "RBAC & Journaux d'Audit", core: true },
+          { name: "Automatisation SSL/TLS", core: false }
         ]
       },
       {
         category: "devops",
-        title: "DevOps, Serveurs & Sécurité",
+        title: "DevOps, Serveurs & Exploitation",
         items: [
           { name: "Docker & Compose", core: true },
           { name: "Portainer", core: true },
@@ -569,6 +653,13 @@ function openProjectModal(projectId) {
         ${proj.tech.map((t) => `<span class="tag">${t}</span>`).join("")}
       </div>
     </div>
+    ${
+      proj.repo
+        ? `<div style="margin-top:1.25rem;">
+            <a href="${proj.repo}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${data.ui["case.source"]}</a>
+          </div>`
+        : ""
+    }
   `;
   modal.hidden = false;
   document.body.style.overflow = "hidden";
@@ -664,8 +755,26 @@ function renderCV(lang) {
           <button type="button" class="case-link-btn" data-open-project="${proj.id}">
             ${data.ui["case.inspect"]}
           </button>
+          ${
+            proj.repo
+              ? `<a href="${proj.repo}" target="_blank" rel="noopener noreferrer" class="case-repo-link">${data.ui["case.source"]}</a>`
+              : ""
+          }
         </div>
       </article>`
+    )
+    .join("");
+
+  document.getElementById("oss-grid").innerHTML = data.openSource
+    .map(
+      (repo, i) => `
+      <a href="${repo.url}" target="_blank" rel="noopener noreferrer" class="oss-card spotlight-card reveal" style="--reveal-delay:${i * 70}ms">
+        <div class="oss-card-top">
+          <span class="oss-name">${repo.name}</span>
+          <span class="oss-lang">${repo.lang}</span>
+        </div>
+        <p class="oss-desc">${repo.desc}</p>
+      </a>`
     )
     .join("");
 

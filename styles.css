@@ -470,6 +470,27 @@ body {
   border-color: var(--accent-text);
 }
 
+.hero-status-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem 1.25rem;
+  margin-top: 0.85rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.status-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.status-check svg {
+  color: var(--accent-text);
+  flex-shrink: 0;
+}
+
 /* Spec Panel */
 .spec-panel {
   background: var(--surface);

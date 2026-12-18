@@ -47,13 +47,17 @@ const CV_DATA = {
       "case.source": "GitHub Repo ↗",
       "oss.title": "Open-Source & Public Engineering",
       "oss.sub": "Selected public repositories on GitHub demonstrating systems, AI/OCR, and full-stack breadth.",
-      "oss.viewAll": "All GitHub Repos →"
+      "oss.viewAll": "All GitHub Repos →",
+      "status.military": "Military Service",
+      "status.license": "Driver's License",
+      "status.passport": "Valid Passport"
     },
     specTabs: {
       tldr: [
         { k: "Experience", v: "6+ years in mission-critical Banking IT", hi: true },
         { k: "Primary Role", v: "Full-Stack Developer" },
         { k: "Availability", v: "Open to Full-Stack roles · Remote / Relocation", hi: true },
+        { k: "Status", v: "Military Service ✓ · Driver's License ✓ · Valid Passport ✓" },
         { k: "Scale Served", v: "500+ internal staff · 10,000+ monthly visitors" },
         { k: "Top Wins", v: "-40% manual work · -60% deploy time · 99.5% uptime", hi: true },
         { k: "Languages", v: "Arabic (Native) · French & English (Pro)" }
@@ -323,13 +327,17 @@ const CV_DATA = {
       "case.source": "Code GitHub ↗",
       "oss.title": "Open-Source & Projets Publics",
       "oss.sub": "Dépôts GitHub sélectionnés illustrant mon expertise systèmes, IA/OCR et Full-Stack.",
-      "oss.viewAll": "Tous les dépôts GitHub →"
+      "oss.viewAll": "Tous les dépôts GitHub →",
+      "status.military": "Service militaire",
+      "status.license": "Permis de conduire",
+      "status.passport": "Passeport valide"
     },
     specTabs: {
       tldr: [
         { k: "Expérience", v: "6+ ans en IT Bancaire critique", hi: true },
         { k: "Poste Cible", v: "Développeur Full-Stack" },
         { k: "Disponibilité", v: "Ouvert aux postes Full-Stack · Télétravail / Mobilité", hi: true },
+        { k: "Statut", v: "Service militaire ✓ · Permis de conduire ✓ · Passeport valide ✓" },
         { k: "Échelle", v: "500+ collaborateurs · 10 000+ visiteurs/mois" },
         { k: "Impact Clé", v: "-40 % manuel · -60 % déploiement · 99,5 % SLA", hi: true },
         { k: "Langues", v: "Arabe (Natif) · Français & Anglais (Pro)" }
